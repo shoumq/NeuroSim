@@ -1,0 +1,447 @@
+{
+  "config": {
+    "config": {
+      "rows": 2,
+      "cols": 2,
+      "horizon": 240,
+      "rate": 0.28,
+      "pattern": "peak",
+      "capacity": 12,
+      "transit": 5,
+      "min_green": 5,
+      "yellow": 2,
+      "fixed_green": 10,
+      "incident_rate": 0.008,
+      "routes": [],
+      "x_coords": [],
+      "y_coords": [],
+      "links": [],
+      "local_policies": [],
+      "exchange_neighbors": false
+    },
+    "seeds": [
+      301,
+      303,
+      305,
+      307,
+      309,
+      311,
+      313,
+      315,
+      317,
+      319
+    ],
+    "controllers": [
+      "fixed",
+      "adaptive",
+      "ceb640c9cb7346b69f788a9c149a6d15-32768",
+      "96c10c0618644ae2ba2aff328e1a0472-32768",
+      "ceb640c9cb7346b69f788a9c149a6d15-0",
+      "96c10c0618644ae2ba2aff328e1a0472-0"
+    ]
+  },
+  "steps": 32768,
+  "training_seed": 7,
+  "models": {
+    "PPO initial": {
+      "id": "ceb640c9cb7346b69f788a9c149a6d15-0",
+      "algorithm": "ppo",
+      "config": {
+        "rows": 2,
+        "cols": 2,
+        "horizon": 240,
+        "rate": 0.28,
+        "pattern": "peak",
+        "capacity": 12,
+        "transit": 5,
+        "min_green": 5,
+        "yellow": 2,
+        "fixed_green": 10,
+        "incident_rate": 0.008,
+        "routes": [],
+        "x_coords": [],
+        "y_coords": [],
+        "links": [],
+        "local_policies": [],
+        "exchange_neighbors": false
+      },
+      "seed": 7,
+      "steps": 0,
+      "sha256": "3dd7c3e3a89ee62fdc68f55977cd8b1d3f681e0b0727f7f80f893f86712e1b27",
+      "schema": 1
+    },
+    "PPO": {
+      "id": "ceb640c9cb7346b69f788a9c149a6d15-32768",
+      "algorithm": "ppo",
+      "config": {
+        "rows": 2,
+        "cols": 2,
+        "horizon": 240,
+        "rate": 0.28,
+        "pattern": "peak",
+        "capacity": 12,
+        "transit": 5,
+        "min_green": 5,
+        "yellow": 2,
+        "fixed_green": 10,
+        "incident_rate": 0.008,
+        "routes": [],
+        "x_coords": [],
+        "y_coords": [],
+        "links": [],
+        "local_policies": [],
+        "exchange_neighbors": false
+      },
+      "seed": 7,
+      "steps": 32768,
+      "sha256": "0795c9cc2d615080ea7fc4d7c6a7c04bd776ec66803ea2e73408d8da6cf8fde3",
+      "schema": 1
+    },
+    "DQN initial": {
+      "id": "96c10c0618644ae2ba2aff328e1a0472-0",
+      "algorithm": "dqn",
+      "config": {
+        "rows": 2,
+        "cols": 2,
+        "horizon": 240,
+        "rate": 0.28,
+        "pattern": "peak",
+        "capacity": 12,
+        "transit": 5,
+        "min_green": 5,
+        "yellow": 2,
+        "fixed_green": 10,
+        "incident_rate": 0.008,
+        "routes": [],
+        "x_coords": [],
+        "y_coords": [],
+        "links": [],
+        "local_policies": [],
+        "exchange_neighbors": false
+      },
+      "seed": 7,
+      "steps": 0,
+      "sha256": "ef2a435c75153dc2460b4f85e10fa9f46f03f301a5ea7b330db3e5e2fa2f6bfc",
+      "schema": 1
+    },
+    "DQN": {
+      "id": "96c10c0618644ae2ba2aff328e1a0472-32768",
+      "algorithm": "dqn",
+      "config": {
+        "rows": 2,
+        "cols": 2,
+        "horizon": 240,
+        "rate": 0.28,
+        "pattern": "peak",
+        "capacity": 12,
+        "transit": 5,
+        "min_green": 5,
+        "yellow": 2,
+        "fixed_green": 10,
+        "incident_rate": 0.008,
+        "routes": [],
+        "x_coords": [],
+        "y_coords": [],
+        "links": [],
+        "local_policies": [],
+        "exchange_neighbors": false
+      },
+      "seed": 7,
+      "steps": 32768,
+      "sha256": "f710ae422a9b0cfa1be29486a77df50243db570019a2f97c8bc3d892a39338f6",
+      "schema": 1
+    }
+  },
+  "experiment_id": "HWZ6ZV7SCWJR2OY7RNZ7MJV3C5",
+  "replay_id": "WTHTTBGMUWL7A3FLD5ZEY3ZZ3D",
+  "summary": [
+    {
+      "low": 47.70554515923861,
+      "std": 3.87840017117181,
+      "high": 53.25442585250684,
+      "mean": 50.479985505872726,
+      "metric": "wait",
+      "controller": "fixed"
+    },
+    {
+      "low": 105.55836801170733,
+      "std": 11.82563358813398,
+      "high": 122.47746532162597,
+      "mean": 114.01791666666665,
+      "metric": "queue",
+      "controller": "fixed"
+    },
+    {
+      "low": 4297.866677993366,
+      "std": 295.1440326349154,
+      "high": 4720.133322006634,
+      "mean": 4509.0,
+      "metric": "throughput",
+      "controller": "fixed"
+    },
+    {
+      "low": 46.924824610346604,
+      "std": 4.383520069199243,
+      "high": 53.19638731842693,
+      "mean": 50.06060596438677,
+      "metric": "travel",
+      "controller": "fixed"
+    },
+    {
+      "low": 52.739581507664106,
+      "std": 3.972399757070952,
+      "high": 58.42294870679833,
+      "mean": 55.58126510723122,
+      "metric": "completion",
+      "controller": "fixed"
+    },
+    {
+      "low": 80.0,
+      "std": 0.0,
+      "high": 80.0,
+      "mean": 80.0,
+      "metric": "changes",
+      "controller": "fixed"
+    },
+    {
+      "low": 50.76603625275766,
+      "std": 6.785125650910314,
+      "high": 60.473609237512306,
+      "mean": 55.61982274513498,
+      "metric": "wait",
+      "controller": "adaptive"
+    },
+    {
+      "low": 112.70122889193767,
+      "std": 18.147148180240805,
+      "high": 138.66460444139568,
+      "mean": 125.68291666666667,
+      "metric": "queue",
+      "controller": "adaptive"
+    },
+    {
+      "low": 3381.5344856947136,
+      "std": 676.5371386701546,
+      "high": 4349.465514305286,
+      "mean": 3865.5,
+      "metric": "throughput",
+      "controller": "adaptive"
+    },
+    {
+      "low": 41.6517708905282,
+      "std": 7.284658083844473,
+      "high": 52.07403182661206,
+      "mean": 46.86290135857013,
+      "metric": "travel",
+      "controller": "adaptive"
+    },
+    {
+      "low": 41.35931515561243,
+      "std": 8.932442858576703,
+      "high": 54.139084528070576,
+      "mean": 47.7491998418415,
+      "metric": "completion",
+      "controller": "adaptive"
+    },
+    {
+      "low": 95.29883026678519,
+      "std": 14.959203781544584,
+      "high": 116.70116973321481,
+      "mean": 106.0,
+      "metric": "changes",
+      "controller": "adaptive"
+    },
+    {
+      "low": 99.97146643183673,
+      "std": 2.5177194280217265,
+      "high": 103.57360239218944,
+      "mean": 101.77253441201309,
+      "metric": "wait",
+      "controller": "ceb640c9cb7346b69f788a9c149a6d15-32768"
+    },
+    {
+      "low": 222.7647739544527,
+      "std": 9.435000425261851,
+      "high": 236.26355937888067,
+      "mean": 229.51416666666668,
+      "metric": "queue",
+      "controller": "ceb640c9cb7346b69f788a9c149a6d15-32768"
+    },
+    {
+      "low": 769.037492427012,
+      "std": 103.39245620450265,
+      "high": 916.962507572988,
+      "mean": 843.0,
+      "metric": "throughput",
+      "controller": "ceb640c9cb7346b69f788a9c149a6d15-32768"
+    },
+    {
+      "low": 8.27865083919081,
+      "std": 0.3367200877373875,
+      "high": 8.760400919486688,
+      "mean": 8.51952587933875,
+      "metric": "travel",
+      "controller": "ceb640c9cb7346b69f788a9c149a6d15-32768"
+    },
+    {
+      "low": 9.527783660885227,
+      "std": 1.1858859727399105,
+      "high": 11.224447101513618,
+      "mean": 10.376115381199423,
+      "metric": "completion",
+      "controller": "ceb640c9cb7346b69f788a9c149a6d15-32768"
+    },
+    {
+      "low": 0.0,
+      "std": 0.0,
+      "high": 0.0,
+      "mean": 0.0,
+      "metric": "changes",
+      "controller": "ceb640c9cb7346b69f788a9c149a6d15-32768"
+    },
+    {
+      "low": 95.68265855301277,
+      "std": 3.3558607657685213,
+      "high": 100.48393490166842,
+      "mean": 98.0832967273406,
+      "metric": "wait",
+      "controller": "96c10c0618644ae2ba2aff328e1a0472-32768"
+    },
+    {
+      "low": 213.25931430051395,
+      "std": 11.128271262702766,
+      "high": 229.180685699486,
+      "mean": 221.21999999999997,
+      "metric": "queue",
+      "controller": "96c10c0618644ae2ba2aff328e1a0472-32768"
+    },
+    {
+      "low": 913.3893611560768,
+      "std": 188.87164954010436,
+      "high": 1183.6106388439232,
+      "mean": 1048.5,
+      "metric": "throughput",
+      "controller": "96c10c0618644ae2ba2aff328e1a0472-32768"
+    },
+    {
+      "low": 9.551940336510341,
+      "std": 6.483210106140149,
+      "high": 18.82755858131185,
+      "mean": 14.189749458911095,
+      "metric": "travel",
+      "controller": "96c10c0618644ae2ba2aff328e1a0472-32768"
+    },
+    {
+      "low": 11.258824055288128,
+      "std": 2.315210897845537,
+      "high": 14.571228264474668,
+      "mean": 12.915026159881398,
+      "metric": "completion",
+      "controller": "96c10c0618644ae2ba2aff328e1a0472-32768"
+    },
+    {
+      "low": 6.24129119081074,
+      "std": 4.695151163109069,
+      "high": 12.95870880918926,
+      "mean": 9.6,
+      "metric": "changes",
+      "controller": "96c10c0618644ae2ba2aff328e1a0472-32768"
+    },
+    {
+      "low": 84.50315443669275,
+      "std": 3.787242639365072,
+      "high": 89.92161479013937,
+      "mean": 87.21238461341606,
+      "metric": "wait",
+      "controller": "ceb640c9cb7346b69f788a9c149a6d15-0"
+    },
+    {
+      "low": 188.36010980518037,
+      "std": 11.693310185162277,
+      "high": 205.08989019481962,
+      "mean": 196.725,
+      "metric": "queue",
+      "controller": "ceb640c9cb7346b69f788a9c149a6d15-0"
+    },
+    {
+      "low": 1716.1025779166566,
+      "std": 188.57359306117067,
+      "high": 1985.8974220833434,
+      "mean": 1851.0,
+      "metric": "throughput",
+      "controller": "ceb640c9cb7346b69f788a9c149a6d15-0"
+    },
+    {
+      "low": 18.24323208222465,
+      "std": 6.710798739024733,
+      "high": 27.844464527543025,
+      "mean": 23.043848304883838,
+      "metric": "travel",
+      "controller": "ceb640c9cb7346b69f788a9c149a6d15-0"
+    },
+    {
+      "low": 21.037200690293812,
+      "std": 2.5094208777502973,
+      "high": 24.62746380015381,
+      "mean": 22.83233224522381,
+      "metric": "completion",
+      "controller": "ceb640c9cb7346b69f788a9c149a6d15-0"
+    },
+    {
+      "low": 36.646234005144464,
+      "std": 2.3118054512532935,
+      "high": 39.95376599485553,
+      "mean": 38.3,
+      "metric": "changes",
+      "controller": "ceb640c9cb7346b69f788a9c149a6d15-0"
+    },
+    {
+      "low": 89.63263553712358,
+      "std": 3.9325024789788077,
+      "high": 95.2589211494311,
+      "mean": 92.44577834327734,
+      "metric": "wait",
+      "controller": "96c10c0618644ae2ba2aff328e1a0472-0"
+    },
+    {
+      "low": 199.70958425220923,
+      "std": 12.327761159920701,
+      "high": 217.34708241445745,
+      "mean": 208.52833333333334,
+      "metric": "queue",
+      "controller": "96c10c0618644ae2ba2aff328e1a0472-0"
+    },
+    {
+      "low": 1210.4573281839569,
+      "std": 257.9728667902886,
+      "high": 1579.5426718160431,
+      "mean": 1395.0,
+      "metric": "throughput",
+      "controller": "96c10c0618644ae2ba2aff328e1a0472-0"
+    },
+    {
+      "low": 13.198610284753023,
+      "std": 6.347117744613926,
+      "high": 22.27951930821444,
+      "mean": 17.73906479648373,
+      "metric": "travel",
+      "controller": "96c10c0618644ae2ba2aff328e1a0472-0"
+    },
+    {
+      "low": 14.919603634719847,
+      "std": 3.1723841880515184,
+      "high": 19.45837750946158,
+      "mean": 17.188990572090713,
+      "metric": "completion",
+      "controller": "96c10c0618644ae2ba2aff328e1a0472-0"
+    },
+    {
+      "low": 35.29945469479961,
+      "std": 2.097617696340303,
+      "high": 38.30054530520039,
+      "mean": 36.8,
+      "metric": "changes",
+      "controller": "96c10c0618644ae2ba2aff328e1a0472-0"
+    }
+  ]
+}

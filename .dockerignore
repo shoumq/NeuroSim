@@ -1,0 +1,16 @@
+**
+!api
+!api/*.go
+!api/go.mod
+!api/go.sum
+!web
+!web/src
+!web/src/**
+!web/*.json
+!web/*.js
+!web/*.ts
+!web/index.html
+web/node_modules
+web/dist
+.venv
+worker/__pycache__

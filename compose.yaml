@@ -1,0 +1,43 @@
+name: neurosim
+services:
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_DB: neurosim
+      POSTGRES_USER: neurosim
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-neurosim-local}
+    volumes:
+      - database:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL","pg_isready -U neurosim"]
+      interval: 3s
+      timeout: 3s
+      retries: 15
+  worker:
+    build: ./worker
+    environment:
+      MODEL_DIR: /models
+    volumes:
+      - checkpoints:/models
+    healthcheck:
+      test: ["CMD","python","-c","import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+  api:
+    build: .
+    environment:
+      DATABASE_URL: postgres://neurosim:${POSTGRES_PASSWORD:-neurosim-local}@db/neurosim?sslmode=disable
+      WORKER_URL: http://worker:8000
+      WEB_DIR: /web
+    ports:
+      - "127.0.0.1:${PORT:-8765}:8080"
+    depends_on:
+      db:
+        condition: service_healthy
+      worker:
+        condition: service_healthy
+volumes:
+  database:
+  checkpoints:
+
