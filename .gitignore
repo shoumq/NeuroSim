@@ -6,4 +6,8 @@ dist/
 models/
 .env
 *.exe
+anylogic/results/
+anylogic/*.alp.bak
+anylogic/*.alp.autosave
+anylogic/*_db/
 

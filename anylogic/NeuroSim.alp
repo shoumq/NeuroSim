@@ -1,0 +1,2600 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AnyLogicWorkspace WorkspaceVersion="1.9" AnyLogicVersion="8.9.11.qualifier" AlpVersion="8.9.11">
+  <Model>
+    <Id>1798170100000</Id>
+    <Name><![CDATA[NeuroSim]]></Name>
+    <Description><![CDATA[Транспортная сеть с регулируемыми перекрёстками. Шаг моделирования — одна секунда.]]></Description>
+    <EngineVersion>6</EngineVersion>
+    <JavaPackageName><![CDATA[neurosim]]></JavaPackageName>
+    <ModelTimeUnit><![CDATA[Second]]></ModelTimeUnit>
+    <Folders/>
+    <ActiveObjectClasses>
+      <ActiveObjectClass>
+        <Id>1798170100001</Id>
+        <Name><![CDATA[Main]]></Name>
+        <StartupCode><![CDATA[initializeNetwork();]]></StartupCode>
+        <Generic>false</Generic>
+        <GenericParameter>
+          <Id>1488382392766</Id>
+          <Name><![CDATA[1488382392766]]></Name>
+          <GenericParameterValue Class="CodeValue">
+            <Code><![CDATA[T]]></Code>
+          </GenericParameterValue>
+          <GenericParameterLabel>Generic parameters:</GenericParameterLabel>
+        </GenericParameter>
+        <FlowChartsUsage>ENTITY</FlowChartsUsage>
+        <SamplesToKeep>100</SamplesToKeep>
+        <LimitNumberOfArrayElements>false</LimitNumberOfArrayElements>
+        <ElementsLimitValue>100</ElementsLimitValue>
+        <MakeDefaultViewArea>true</MakeDefaultViewArea>
+        <SceneGridColor/>
+        <SceneBackgroundColor>-4144960</SceneBackgroundColor>
+        <EnvironmentResourceRef/>
+        <EnvironmentType>NONE</EnvironmentType>
+        <EnvironmentRotationX>0</EnvironmentRotationX>
+        <EnvironmentRotationY>0</EnvironmentRotationY>
+        <EnvironmentRotationZ>0</EnvironmentRotationZ>
+        <EnvironmentIntensity>1</EnvironmentIntensity>
+        <AgentProperties>
+          <EnvironmentDefinesInitialLocation>true</EnvironmentDefinesInitialLocation>
+          <RotateAnimationTowardsMovement>true</RotateAnimationTowardsMovement>
+          <RotateAnimationVertically>false</RotateAnimationVertically>
+          <VelocityCode Class="CodeUnitValue">
+            <Code><![CDATA[10]]></Code>
+            <Unit Class="SpeedUnits"><![CDATA[MPS]]></Unit>
+          </VelocityCode>
+          <PhysicalLength Class="CodeUnitValue">
+            <Code><![CDATA[1]]></Code>
+            <Unit Class="LengthUnits"><![CDATA[METER]]></Unit>
+          </PhysicalLength>
+          <PhysicalWidth Class="CodeUnitValue">
+            <Code><![CDATA[1]]></Code>
+            <Unit Class="LengthUnits"><![CDATA[METER]]></Unit>
+          </PhysicalWidth>
+          <PhysicalHeight Class="CodeUnitValue">
+            <Code><![CDATA[1]]></Code>
+            <Unit Class="LengthUnits"><![CDATA[METER]]></Unit>
+          </PhysicalHeight>
+        </AgentProperties>
+        <EnvironmentProperties>
+          <EnableSteps>false</EnableSteps>
+          <StepDurationCode Class="CodeUnitValue">
+            <Code><![CDATA[1.0]]></Code>
+            <Unit Class="TimeUnits"><![CDATA[SECOND]]></Unit>
+          </StepDurationCode>
+          <SpaceType>CONTINUOUS</SpaceType>
+          <WidthCode>500</WidthCode>
+          <HeightCode>500</HeightCode>
+          <ZHeightCode>0</ZHeightCode>
+          <ColumnsCountCode>100</ColumnsCountCode>
+          <RowsCountCode>100</RowsCountCode>
+          <NeigborhoodType>MOORE</NeigborhoodType>
+          <LayoutType>USER_DEF</LayoutType>
+          <NetworkType>USER_DEF</NetworkType>
+          <ConnectionsPerAgentCode>2</ConnectionsPerAgentCode>
+          <ConnectionsRangeCode>50</ConnectionsRangeCode>
+          <NeighborLinkFractionCode>0.95</NeighborLinkFractionCode>
+          <MCode>10</MCode>
+        </EnvironmentProperties>
+        <DatasetsCreationProperties>
+          <AutoCreate>false</AutoCreate>
+          <Id>1282292499996</Id>
+          <OccurrenceAtTime>true</OccurrenceAtTime>
+          <OccurrenceDate>1488441600000</OccurrenceDate>
+          <OccurrenceTime Class="CodeUnitValue">
+            <Code><![CDATA[0]]></Code>
+            <Unit Class="TimeUnits"><![CDATA[SECOND]]></Unit>
+          </OccurrenceTime>
+          <RecurrenceCode Class="CodeUnitValue">
+            <Code><![CDATA[1]]></Code>
+            <Unit Class="TimeUnits"><![CDATA[SECOND]]></Unit>
+          </RecurrenceCode>
+        </DatasetsCreationProperties>
+        <ScaleRuler>
+          <Id>1488382392767</Id>
+          <Name><![CDATA[scale]]></Name>
+          <X>0</X>
+          <Y>-150</Y>
+          <PublicFlag>false</PublicFlag>
+          <PresentationFlag>false</PresentationFlag>
+          <ShowLabel>false</ShowLabel>
+          <DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+          <Length>100</Length>
+          <Rotation>0</Rotation>
+          <ScaleType>BASED_ON_LENGTH</ScaleType>
+          <ModelLength>10</ModelLength>
+          <LengthUnits>METER</LengthUnits>
+          <Scale>10</Scale>
+          <InheritedFromParentAgentType>true</InheritedFromParentAgentType>
+        </ScaleRuler>
+        <CurrentLevel>1798170100027</CurrentLevel>
+        <ConnectionsId>1391000944205</ConnectionsId>
+        <Variables>
+          <Variable Class="Parameter">
+            <Id>1798170100002</Id>
+            <Name><![CDATA[gridRows]]></Name>
+            <X>30</X>
+            <Y>770</Y>
+            <Label>
+              <X>12</X>
+              <Y>0</Y>
+            </Label>
+            <PublicFlag>false</PublicFlag>
+            <PresentationFlag>false</PresentationFlag>
+            <ShowLabel>true</ShowLabel>
+            <Properties SaveInSnapshot="true" ModificatorType="STATIC">
+              <Type><![CDATA[int]]></Type>
+              <UnitType>NONE</UnitType>
+              <SdArray>false</SdArray>
+              <DefaultValue Class="CodeValue">
+                <Code><![CDATA[2]]></Code>
+              </DefaultValue>
+              <ParameterEditor>
+                <Id>1798170100200</Id>
+                <EditorContolType>TEXT_BOX</EditorContolType>
+                <MinSliderValue>0</MinSliderValue>
+                <MaxSliderValue>100</MaxSliderValue>
+                <DelimeterType>NO_DELIMETER</DelimeterType>
+              </ParameterEditor>
+            </Properties>
+          </Variable>
+          <Variable Class="Parameter">
+            <Id>1798170100003</Id>
+            <Name><![CDATA[gridCols]]></Name>
+            <X>235</X>
+            <Y>770</Y>
+            <Label>
+              <X>12</X>
+              <Y>0</Y>
+            </Label>
+            <PublicFlag>false</PublicFlag>
+            <PresentationFlag>false</PresentationFlag>
+            <ShowLabel>true</ShowLabel>
+            <Properties SaveInSnapshot="true" ModificatorType="STATIC">
+              <Type><![CDATA[int]]></Type>
+              <UnitType>NONE</UnitType>
+              <SdArray>false</SdArray>
+              <DefaultValue Class="CodeValue">
+                <Code><![CDATA[2]]></Code>
+              </DefaultValue>
+              <ParameterEditor>
+                <Id>1798170100201</Id>
+                <EditorContolType>TEXT_BOX</EditorContolType>
+                <MinSliderValue>0</MinSliderValue>
+                <MaxSliderValue>100</MaxSliderValue>
+                <DelimeterType>NO_DELIMETER</DelimeterType>
+              </ParameterEditor>
+            </Properties>
+          </Variable>
+          <Variable Class="Parameter">
+            <Id>1798170100004</Id>
+            <Name><![CDATA[horizon]]></Name>
+            <X>440</X>
+            <Y>770</Y>
+            <Label>
+              <X>12</X>
+              <Y>0</Y>
+            </Label>
+            <PublicFlag>false</PublicFlag>
+            <PresentationFlag>false</PresentationFlag>
+            <ShowLabel>true</ShowLabel>
+            <Properties SaveInSnapshot="true" ModificatorType="STATIC">
+              <Type><![CDATA[int]]></Type>
+              <UnitType>NONE</UnitType>
+              <SdArray>false</SdArray>
+              <DefaultValue Class="CodeValue">
+                <Code><![CDATA[240]]></Code>
+              </DefaultValue>
+              <ParameterEditor>
+                <Id>1798170100202</Id>
+                <EditorContolType>TEXT_BOX</EditorContolType>
+                <MinSliderValue>0</MinSliderValue>
+                <MaxSliderValue>100</MaxSliderValue>
+                <DelimeterType>NO_DELIMETER</DelimeterType>
+              </ParameterEditor>
+            </Properties>
+          </Variable>
+          <Variable Class="Parameter">
+            <Id>1798170100005</Id>
+            <Name><![CDATA[scenarioSeed]]></Name>
+            <X>645</X>
+            <Y>770</Y>
+            <Label>
+              <X>12</X>
+              <Y>0</Y>
+            </Label>
+            <PublicFlag>false</PublicFlag>
+            <PresentationFlag>false</PresentationFlag>
+            <ShowLabel>true</ShowLabel>
+            <Properties SaveInSnapshot="true" ModificatorType="STATIC">
+              <Type><![CDATA[int]]></Type>
+              <UnitType>NONE</UnitType>
+              <SdArray>false</SdArray>
+              <DefaultValue Class="CodeValue">
+                <Code><![CDATA[101]]></Code>
+              </DefaultValue>
+              <ParameterEditor>
+                <Id>1798170100203</Id>
+                <EditorContolType>TEXT_BOX</EditorContolType>
+                <MinSliderValue>0</MinSliderValue>
+                <MaxSliderValue>100</MaxSliderValue>
+                <DelimeterType>NO_DELIMETER</DelimeterType>
+              </ParameterEditor>
+            </Properties>
+          </Variable>
+          <Variable Class="Parameter">
+            <Id>1798170100006</Id>
+            <Name><![CDATA[arrivalRate]]></Name>
+            <X>850</X>
+            <Y>770</Y>
+            <Label>
+              <X>12</X>
+              <Y>0</Y>
+            </Label>
+            <PublicFlag>false</PublicFlag>
+            <PresentationFlag>false</PresentationFlag>
+            <ShowLabel>true</ShowLabel>
+            <Properties SaveInSnapshot="true" ModificatorType="STATIC">
+              <Type><![CDATA[double]]></Type>
+              <UnitType>NONE</UnitType>
+              <SdArray>false</SdArray>
+              <DefaultValue Class="CodeValue">
+                <Code><![CDATA[0.28]]></Code>
+              </DefaultValue>
+              <ParameterEditor>
+                <Id>1798170100204</Id>
+                <EditorContolType>TEXT_BOX</EditorContolType>
+                <MinSliderValue>0</MinSliderValue>
+                <MaxSliderValue>100</MaxSliderValue>
+                <DelimeterType>NO_DELIMETER</DelimeterType>
+              </ParameterEditor>
+            </Properties>
+          </Variable>
+          <Variable Class="Parameter">
+            <Id>1798170100007</Id>
+            <Name><![CDATA[demandPattern]]></Name>
+            <X>30</X>
+            <Y>814</Y>
+            <Label>
+              <X>12</X>
+              <Y>0</Y>
+            </Label>
+            <PublicFlag>false</PublicFlag>
+            <PresentationFlag>false</PresentationFlag>
+            <ShowLabel>true</ShowLabel>
+            <Properties SaveInSnapshot="true" ModificatorType="STATIC">
+              <Type><![CDATA[String]]></Type>
+              <UnitType>NONE</UnitType>
+              <SdArray>false</SdArray>
+              <DefaultValue Class="CodeValue">
+                <Code><![CDATA["peak"]]></Code>
+              </DefaultValue>
+              <ParameterEditor>
+                <Id>1798170100205</Id>
+                <EditorContolType>TEXT_BOX</EditorContolType>
+                <MinSliderValue>0</MinSliderValue>
+                <MaxSliderValue>100</MaxSliderValue>
+                <DelimeterType>NO_DELIMETER</DelimeterType>
+              </ParameterEditor>
+            </Properties>
+          </Variable>
+          <Variable Class="Parameter">
+            <Id>1798170100008</Id>
+            <Name><![CDATA[laneCapacity]]></Name>
+            <X>235</X>
+            <Y>814</Y>
+            <Label>
+              <X>12</X>
+              <Y>0</Y>
+            </Label>
+            <PublicFlag>false</PublicFlag>
+            <PresentationFlag>false</PresentationFlag>
+            <ShowLabel>true</ShowLabel>
+            <Properties SaveInSnapshot="true" ModificatorType="STATIC">
+              <Type><![CDATA[int]]></Type>
+              <UnitType>NONE</UnitType>
+              <SdArray>false</SdArray>
+              <DefaultValue Class="CodeValue">
+                <Code><![CDATA[12]]></Code>
+              </DefaultValue>
+              <ParameterEditor>
+                <Id>1798170100206</Id>
+                <EditorContolType>TEXT_BOX</EditorContolType>
+                <MinSliderValue>0</MinSliderValue>
+                <MaxSliderValue>100</MaxSliderValue>
+                <DelimeterType>NO_DELIMETER</DelimeterType>
+              </ParameterEditor>
+            </Properties>
+          </Variable>
+          <Variable Class="Parameter">
+            <Id>1798170100009</Id>
+            <Name><![CDATA[transitSeconds]]></Name>
+            <X>440</X>
+            <Y>814</Y>
+            <Label>
+              <X>12</X>
+              <Y>0</Y>
+            </Label>
+            <PublicFlag>false</PublicFlag>
+            <PresentationFlag>false</PresentationFlag>
+            <ShowLabel>true</ShowLabel>
+            <Properties SaveInSnapshot="true" ModificatorType="STATIC">
+              <Type><![CDATA[int]]></Type>
+              <UnitType>NONE</UnitType>
+              <SdArray>false</SdArray>
+              <DefaultValue Class="CodeValue">
+                <Code><![CDATA[5]]></Code>
+              </DefaultValue>
+              <ParameterEditor>
+                <Id>1798170100207</Id>
+                <EditorContolType>TEXT_BOX</EditorContolType>
+                <MinSliderValue>0</MinSliderValue>
+                <MaxSliderValue>100</MaxSliderValue>
+                <DelimeterType>NO_DELIMETER</DelimeterType>
+              </ParameterEditor>
+            </Properties>
+          </Variable>
+          <Variable Class="Parameter">
+            <Id>1798170100010</Id>
+            <Name><![CDATA[minGreen]]></Name>
+            <X>645</X>
+            <Y>814</Y>
+            <Label>
+              <X>12</X>
+              <Y>0</Y>
+            </Label>
+            <PublicFlag>false</PublicFlag>
+            <PresentationFlag>false</PresentationFlag>
+            <ShowLabel>true</ShowLabel>
+            <Properties SaveInSnapshot="true" ModificatorType="STATIC">
+              <Type><![CDATA[int]]></Type>
+              <UnitType>NONE</UnitType>
+              <SdArray>false</SdArray>
+              <DefaultValue Class="CodeValue">
+                <Code><![CDATA[5]]></Code>
+              </DefaultValue>
+              <ParameterEditor>
+                <Id>1798170100208</Id>
+                <EditorContolType>TEXT_BOX</EditorContolType>
+                <MinSliderValue>0</MinSliderValue>
+                <MaxSliderValue>100</MaxSliderValue>
+                <DelimeterType>NO_DELIMETER</DelimeterType>
+              </ParameterEditor>
+            </Properties>
+          </Variable>
+          <Variable Class="Parameter">
+            <Id>1798170100011</Id>
+            <Name><![CDATA[yellowSeconds]]></Name>
+            <X>850</X>
+            <Y>814</Y>
+            <Label>
+              <X>12</X>
+              <Y>0</Y>
+            </Label>
+            <PublicFlag>false</PublicFlag>
+            <PresentationFlag>false</PresentationFlag>
+            <ShowLabel>true</ShowLabel>
+            <Properties SaveInSnapshot="true" ModificatorType="STATIC">
+              <Type><![CDATA[int]]></Type>
+              <UnitType>NONE</UnitType>
+              <SdArray>false</SdArray>
+              <DefaultValue Class="CodeValue">
+                <Code><![CDATA[2]]></Code>
+              </DefaultValue>
+              <ParameterEditor>
+                <Id>1798170100209</Id>
+                <EditorContolType>TEXT_BOX</EditorContolType>
+                <MinSliderValue>0</MinSliderValue>
+                <MaxSliderValue>100</MaxSliderValue>
+                <DelimeterType>NO_DELIMETER</DelimeterType>
+              </ParameterEditor>
+            </Properties>
+          </Variable>
+          <Variable Class="Parameter">
+            <Id>1798170100012</Id>
+            <Name><![CDATA[fixedGreen]]></Name>
+            <X>30</X>
+            <Y>858</Y>
+            <Label>
+              <X>12</X>
+              <Y>0</Y>
+            </Label>
+            <PublicFlag>false</PublicFlag>
+            <PresentationFlag>false</PresentationFlag>
+            <ShowLabel>true</ShowLabel>
+            <Properties SaveInSnapshot="true" ModificatorType="STATIC">
+              <Type><![CDATA[int]]></Type>
+              <UnitType>NONE</UnitType>
+              <SdArray>false</SdArray>
+              <DefaultValue Class="CodeValue">
+                <Code><![CDATA[10]]></Code>
+              </DefaultValue>
+              <ParameterEditor>
+                <Id>1798170100210</Id>
+                <EditorContolType>TEXT_BOX</EditorContolType>
+                <MinSliderValue>0</MinSliderValue>
+                <MaxSliderValue>100</MaxSliderValue>
+                <DelimeterType>NO_DELIMETER</DelimeterType>
+              </ParameterEditor>
+            </Properties>
+          </Variable>
+          <Variable Class="Parameter">
+            <Id>1798170100013</Id>
+            <Name><![CDATA[incidentRate]]></Name>
+            <X>235</X>
+            <Y>858</Y>
+            <Label>
+              <X>12</X>
+              <Y>0</Y>
+            </Label>
+            <PublicFlag>false</PublicFlag>
+            <PresentationFlag>false</PresentationFlag>
+            <ShowLabel>true</ShowLabel>
+            <Properties SaveInSnapshot="true" ModificatorType="STATIC">
+              <Type><![CDATA[double]]></Type>
+              <UnitType>NONE</UnitType>
+              <SdArray>false</SdArray>
+              <DefaultValue Class="CodeValue">
+                <Code><![CDATA[0.008]]></Code>
+              </DefaultValue>
+              <ParameterEditor>
+                <Id>1798170100211</Id>
+                <EditorContolType>TEXT_BOX</EditorContolType>
+                <MinSliderValue>0</MinSliderValue>
+                <MaxSliderValue>100</MaxSliderValue>
+                <DelimeterType>NO_DELIMETER</DelimeterType>
+              </ParameterEditor>
+            </Properties>
+          </Variable>
+          <Variable Class="Parameter">
+            <Id>1798170100014</Id>
+            <Name><![CDATA[roadLinks]]></Name>
+            <X>440</X>
+            <Y>858</Y>
+            <Label>
+              <X>12</X>
+              <Y>0</Y>
+            </Label>
+            <PublicFlag>false</PublicFlag>
+            <PresentationFlag>false</PresentationFlag>
+            <ShowLabel>true</ShowLabel>
+            <Properties SaveInSnapshot="true" ModificatorType="STATIC">
+              <Type><![CDATA[int[][]]]></Type>
+              <UnitType>NONE</UnitType>
+              <SdArray>false</SdArray>
+              <DefaultValue Class="CodeValue">
+                <Code><![CDATA[new int[0][]]]></Code>
+              </DefaultValue>
+              <ParameterEditor>
+                <Id>1798170100212</Id>
+                <EditorContolType>TEXT_BOX</EditorContolType>
+                <MinSliderValue>0</MinSliderValue>
+                <MaxSliderValue>100</MaxSliderValue>
+                <DelimeterType>NO_DELIMETER</DelimeterType>
+              </ParameterEditor>
+            </Properties>
+          </Variable>
+          <Variable Class="Parameter">
+            <Id>1798170100015</Id>
+            <Name><![CDATA[routes]]></Name>
+            <X>645</X>
+            <Y>858</Y>
+            <Label>
+              <X>12</X>
+              <Y>0</Y>
+            </Label>
+            <PublicFlag>false</PublicFlag>
+            <PresentationFlag>false</PresentationFlag>
+            <ShowLabel>true</ShowLabel>
+            <Properties SaveInSnapshot="true" ModificatorType="STATIC">
+              <Type><![CDATA[int[][]]]></Type>
+              <UnitType>NONE</UnitType>
+              <SdArray>false</SdArray>
+              <DefaultValue Class="CodeValue">
+                <Code><![CDATA[new int[0][]]]></Code>
+              </DefaultValue>
+              <ParameterEditor>
+                <Id>1798170100213</Id>
+                <EditorContolType>TEXT_BOX</EditorContolType>
+                <MinSliderValue>0</MinSliderValue>
+                <MaxSliderValue>100</MaxSliderValue>
+                <DelimeterType>NO_DELIMETER</DelimeterType>
+              </ParameterEditor>
+            </Properties>
+          </Variable>
+          <Variable Class="Parameter">
+            <Id>1798170100016</Id>
+            <Name><![CDATA[localPolicies]]></Name>
+            <X>850</X>
+            <Y>858</Y>
+            <Label>
+              <X>12</X>
+              <Y>0</Y>
+            </Label>
+            <PublicFlag>false</PublicFlag>
+            <PresentationFlag>false</PresentationFlag>
+            <ShowLabel>true</ShowLabel>
+            <Properties SaveInSnapshot="true" ModificatorType="STATIC">
+              <Type><![CDATA[String[]]]></Type>
+              <UnitType>NONE</UnitType>
+              <SdArray>false</SdArray>
+              <DefaultValue Class="CodeValue">
+                <Code><![CDATA[new String[0]]]></Code>
+              </DefaultValue>
+              <ParameterEditor>
+                <Id>1798170100214</Id>
+                <EditorContolType>TEXT_BOX</EditorContolType>
+                <MinSliderValue>0</MinSliderValue>
+                <MaxSliderValue>100</MaxSliderValue>
+                <DelimeterType>NO_DELIMETER</DelimeterType>
+              </ParameterEditor>
+            </Properties>
+          </Variable>
+          <Variable Class="Parameter">
+            <Id>1798170100017</Id>
+            <Name><![CDATA[exchangeNeighbors]]></Name>
+            <X>30</X>
+            <Y>902</Y>
+            <Label>
+              <X>12</X>
+              <Y>0</Y>
+            </Label>
+            <PublicFlag>false</PublicFlag>
+            <PresentationFlag>false</PresentationFlag>
+            <ShowLabel>true</ShowLabel>
+            <Properties SaveInSnapshot="true" ModificatorType="STATIC">
+              <Type><![CDATA[boolean]]></Type>
+              <UnitType>NONE</UnitType>
+              <SdArray>false</SdArray>
+              <DefaultValue Class="CodeValue">
+                <Code><![CDATA[false]]></Code>
+              </DefaultValue>
+              <ParameterEditor>
+                <Id>1798170100215</Id>
+                <EditorContolType>TEXT_BOX</EditorContolType>
+                <MinSliderValue>0</MinSliderValue>
+                <MaxSliderValue>100</MaxSliderValue>
+                <DelimeterType>NO_DELIMETER</DelimeterType>
+              </ParameterEditor>
+            </Properties>
+          </Variable>
+          <Variable Class="Parameter">
+            <Id>1798170100018</Id>
+            <Name><![CDATA[controller]]></Name>
+            <X>235</X>
+            <Y>902</Y>
+            <Label>
+              <X>12</X>
+              <Y>0</Y>
+            </Label>
+            <PublicFlag>false</PublicFlag>
+            <PresentationFlag>false</PresentationFlag>
+            <ShowLabel>true</ShowLabel>
+            <Properties SaveInSnapshot="true" ModificatorType="STATIC">
+              <Type><![CDATA[String]]></Type>
+              <UnitType>NONE</UnitType>
+              <SdArray>false</SdArray>
+              <DefaultValue Class="CodeValue">
+                <Code><![CDATA["adaptive"]]></Code>
+              </DefaultValue>
+              <ParameterEditor>
+                <Id>1798170100216</Id>
+                <EditorContolType>TEXT_BOX</EditorContolType>
+                <MinSliderValue>0</MinSliderValue>
+                <MaxSliderValue>100</MaxSliderValue>
+                <DelimeterType>NO_DELIMETER</DelimeterType>
+              </ParameterEditor>
+            </Properties>
+          </Variable>
+          <Variable Class="PlainVariable">
+            <Id>1798170100019</Id>
+            <Name><![CDATA[traffic]]></Name>
+            <X>30</X>
+            <Y>960</Y>
+            <Label>
+              <X>12</X>
+              <Y>0</Y>
+            </Label>
+            <PublicFlag>false</PublicFlag>
+            <PresentationFlag>false</PresentationFlag>
+            <ShowLabel>true</ShowLabel>
+            <Properties SaveInSnapshot="true" Constant="false" AccessType="public" StaticVariable="false">
+              <Type><![CDATA[TrafficNetwork]]></Type>
+            </Properties>
+          </Variable>
+          <Variable Class="PlainVariable">
+            <Id>1798170100020</Id>
+            <Name><![CDATA[displayMap]]></Name>
+            <X>235</X>
+            <Y>960</Y>
+            <Label>
+              <X>12</X>
+              <Y>0</Y>
+            </Label>
+            <PublicFlag>false</PublicFlag>
+            <PresentationFlag>false</PresentationFlag>
+            <ShowLabel>true</ShowLabel>
+            <Properties SaveInSnapshot="true" Constant="false" AccessType="public" StaticVariable="false">
+              <Type><![CDATA[TrafficView]]></Type>
+            </Properties>
+          </Variable>
+          <Variable Class="PlainVariable">
+            <Id>1798170100021</Id>
+            <Name><![CDATA[modeName]]></Name>
+            <X>440</X>
+            <Y>960</Y>
+            <Label>
+              <X>12</X>
+              <Y>0</Y>
+            </Label>
+            <PublicFlag>false</PublicFlag>
+            <PresentationFlag>false</PresentationFlag>
+            <ShowLabel>true</ShowLabel>
+            <Properties SaveInSnapshot="true" Constant="false" AccessType="public" StaticVariable="false">
+              <Type><![CDATA[String]]></Type>
+            </Properties>
+          </Variable>
+          <Variable Class="PlainVariable">
+            <Id>1798170100022</Id>
+            <Name><![CDATA[runLog]]></Name>
+            <X>645</X>
+            <Y>960</Y>
+            <Label>
+              <X>12</X>
+              <Y>0</Y>
+            </Label>
+            <PublicFlag>false</PublicFlag>
+            <PresentationFlag>false</PresentationFlag>
+            <ShowLabel>true</ShowLabel>
+            <Properties SaveInSnapshot="true" Constant="false" AccessType="public" StaticVariable="false">
+              <Type><![CDATA[StringBuilder]]></Type>
+            </Properties>
+          </Variable>
+        </Variables>
+        <Events>
+          <Event>
+            <Id>1798170100023</Id>
+            <Name><![CDATA[trafficTick]]></Name>
+            <X>30</X>
+            <Y>1010</Y>
+            <Label>
+              <X>12</X>
+              <Y>0</Y>
+            </Label>
+            <PublicFlag>false</PublicFlag>
+            <PresentationFlag>false</PresentationFlag>
+            <ShowLabel>true</ShowLabel>
+            <Properties TriggerType="timeout" Mode="cyclic">
+              <Timeout Class="CodeUnitValue">
+                <Code><![CDATA[1]]></Code>
+                <Unit Class="TimeUnits"><![CDATA[SECOND]]></Unit>
+              </Timeout>
+              <Rate Class="CodeUnitValue">
+                <Code><![CDATA[1]]></Code>
+                <Unit Class="RateUnits"><![CDATA[PER_SECOND]]></Unit>
+              </Rate>
+              <OccurrenceAtTime>true</OccurrenceAtTime>
+              <OccurrenceDate>1798170100000</OccurrenceDate>
+              <OccurrenceTime Class="CodeUnitValue">
+                <Code><![CDATA[1]]></Code>
+                <Unit Class="TimeUnits"><![CDATA[SECOND]]></Unit>
+              </OccurrenceTime>
+              <RecurrenceCode Class="CodeUnitValue">
+                <Code><![CDATA[1]]></Code>
+                <Unit Class="TimeUnits"><![CDATA[SECOND]]></Unit>
+              </RecurrenceCode>
+              <Condition><![CDATA[false]]></Condition>
+            </Properties>
+            <Action><![CDATA[traffic.step(traffic.decide(modeName));
+displayMap.refresh();
+recordStep();
+if (traffic.t == horizon) {
+    saveResults();
+    getEngine().finish();
+}]]></Action>
+          </Event>
+        </Events>
+        <Functions>
+          <Function AccessType="public" StaticFunction="false">
+            <ReturnModificator>VOID</ReturnModificator>
+            <ReturnType>double</ReturnType>
+            <Id>1798170100024</Id>
+            <Name><![CDATA[initializeNetwork]]></Name>
+            <X>235</X>
+            <Y>1010</Y>
+            <Label>
+              <X>12</X>
+              <Y>0</Y>
+            </Label>
+            <PublicFlag>false</PublicFlag>
+            <PresentationFlag>false</PresentationFlag>
+            <ShowLabel>true</ShowLabel>
+            <Body><![CDATA[traffic = new TrafficNetwork(gridRows, gridCols, horizon, scenarioSeed,
+    arrivalRate, demandPattern, laneCapacity, transitSeconds, minGreen,
+    yellowSeconds, fixedGreen, incidentRate, roadLinks, routes, localPolicies, exchangeNeighbors);
+modeName = controller;
+displayMap = new TrafficView(traffic, roadLayer);
+runLog = new StringBuilder("seed,controller,t,generated,completed,queued,wait,queue,throughput,travel,completion,changes,reward\n");]]></Body>
+          </Function>
+          <Function AccessType="public" StaticFunction="false">
+            <ReturnModificator>VOID</ReturnModificator>
+            <ReturnType>double</ReturnType>
+            <Id>1798170100025</Id>
+            <Name><![CDATA[recordStep]]></Name>
+            <X>440</X>
+            <Y>1010</Y>
+            <Label>
+              <X>12</X>
+              <Y>0</Y>
+            </Label>
+            <PublicFlag>false</PublicFlag>
+            <PresentationFlag>false</PresentationFlag>
+            <ShowLabel>true</ShowLabel>
+            <Body><![CDATA[runLog.append(scenarioSeed).append(',').append(modeName).append(',').append(traffic.t)
+    .append(',').append(traffic.generated).append(',').append(traffic.completed).append(',').append(traffic.queued);
+for (double value : traffic.metrics()) runLog.append(',').append(value);
+runLog.append(',').append(traffic.reward).append('\n');]]></Body>
+          </Function>
+          <Function AccessType="public" StaticFunction="false">
+            <ReturnModificator>VOID</ReturnModificator>
+            <ReturnType>double</ReturnType>
+            <Id>1798170100026</Id>
+            <Name><![CDATA[saveResults]]></Name>
+            <X>645</X>
+            <Y>1010</Y>
+            <Label>
+              <X>12</X>
+              <Y>0</Y>
+            </Label>
+            <PublicFlag>false</PublicFlag>
+            <PresentationFlag>false</PresentationFlag>
+            <ShowLabel>true</ShowLabel>
+            <Body><![CDATA[try {
+    java.nio.file.Path folder = java.nio.file.Files.createDirectories(java.nio.file.Paths.get("results"));
+    java.nio.file.Path output = java.nio.file.Files.createTempFile(folder, "traffic-" + scenarioSeed + "-", ".csv");
+    java.nio.file.Files.writeString(output, runLog.toString());
+    traceln(output.toAbsolutePath().toString());
+} catch (java.io.IOException ex) {
+    traceln("Ошибка сохранения CSV — " + ex.getMessage());
+}]]></Body>
+          </Function>
+        </Functions>
+        <AgentLinks>
+          <AgentLink>
+            <Id>1391000944205</Id>
+            <Name><![CDATA[connections]]></Name>
+            <X>50</X>
+            <Y>-50</Y>
+            <Label>
+              <X>15</X>
+              <Y>0</Y>
+            </Label>
+            <PublicFlag>false</PublicFlag>
+            <PresentationFlag>true</PresentationFlag>
+            <ShowLabel>true</ShowLabel>
+            <HandleReceiveInConnections>false</HandleReceiveInConnections>
+            <AgentLinkType>COLLECTION_OF_LINKS</AgentLinkType>
+            <AgentLinkBidirectional>true</AgentLinkBidirectional>
+            <MessageType>Object</MessageType>
+            <LineStyle>SOLID</LineStyle>
+            <LineWidth>1</LineWidth>
+            <LineColor>-16777216</LineColor>
+            <LineZOrder>UNDER_AGENTS</LineZOrder>
+            <LineArrow>NONE</LineArrow>
+            <LineArrowPosition>END</LineArrowPosition>
+          </AgentLink>
+        </AgentLinks>
+        <Presentation>
+          <Level>
+            <Id>1798170100027</Id>
+            <Name><![CDATA[level]]></Name>
+            <X>0</X>
+            <Y>0</Y>
+            <Label>
+              <X>12</X>
+              <Y>0</Y>
+            </Label>
+            <PublicFlag>true</PublicFlag>
+            <PresentationFlag>true</PresentationFlag>
+            <ShowLabel>false</ShowLabel>
+            <DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+            <Z>0</Z>
+            <LevelVisibility>ALWAYS_SHOW</LevelVisibility>
+            <Presentation>
+              <Rectangle>
+                <Id>1798170100028</Id>
+                <Name><![CDATA[background]]></Name>
+                <X>0</X>
+                <Y>0</Y>
+                <Label>
+                  <X>12</X>
+                  <Y>0</Y>
+                </Label>
+                <PublicFlag>true</PublicFlag>
+                <PresentationFlag>true</PresentationFlag>
+                <ShowLabel>false</ShowLabel>
+                <DrawMode>SHAPE_DRAW_2D</DrawMode>
+                <EmbeddedIcon>false</EmbeddedIcon>
+                <Z>0</Z>
+                <ZHeight>0</ZHeight>
+                <LineWidth>1</LineWidth>
+                <LineColor/>
+                <LineMaterial>null</LineMaterial>
+                <LineStyle>SOLID</LineStyle>
+                <Width>1080</Width>
+                <Height>690</Height>
+                <Rotation>0.0</Rotation>
+                <FillColor>-394244</FillColor>
+                <FillMaterial>null</FillMaterial>
+              </Rectangle>
+              <Rectangle>
+                <Id>1798170100029</Id>
+                <Name><![CDATA[header]]></Name>
+                <X>0</X>
+                <Y>0</Y>
+                <Label>
+                  <X>12</X>
+                  <Y>0</Y>
+                </Label>
+                <PublicFlag>true</PublicFlag>
+                <PresentationFlag>true</PresentationFlag>
+                <ShowLabel>false</ShowLabel>
+                <DrawMode>SHAPE_DRAW_2D</DrawMode>
+                <EmbeddedIcon>false</EmbeddedIcon>
+                <Z>0</Z>
+                <ZHeight>0</ZHeight>
+                <LineWidth>1</LineWidth>
+                <LineColor/>
+                <LineMaterial>null</LineMaterial>
+                <LineStyle>SOLID</LineStyle>
+                <Width>1080</Width>
+                <Height>78</Height>
+                <Rotation>0.0</Rotation>
+                <FillColor>-15586240</FillColor>
+                <FillMaterial>null</FillMaterial>
+              </Rectangle>
+              <Rectangle>
+                <Id>1798170100030</Id>
+                <Name><![CDATA[brand]]></Name>
+                <X>28</X>
+                <Y>24</Y>
+                <Label>
+                  <X>12</X>
+                  <Y>0</Y>
+                </Label>
+                <PublicFlag>true</PublicFlag>
+                <PresentationFlag>true</PresentationFlag>
+                <ShowLabel>false</ShowLabel>
+                <DrawMode>SHAPE_DRAW_2D</DrawMode>
+                <EmbeddedIcon>false</EmbeddedIcon>
+                <Z>0</Z>
+                <ZHeight>0</ZHeight>
+                <LineWidth>1</LineWidth>
+                <LineColor/>
+                <LineMaterial>null</LineMaterial>
+                <LineStyle>SOLID</LineStyle>
+                <Width>5</Width>
+                <Height>31</Height>
+                <Rotation>0.0</Rotation>
+                <FillColor>-12265546</FillColor>
+                <FillMaterial>null</FillMaterial>
+              </Rectangle>
+              <Text>
+                <Id>1798170100031</Id>
+                <Name><![CDATA[brandText]]></Name>
+                <X>46</X>
+                <Y>18</Y>
+                <Label>
+                  <X>12</X>
+                  <Y>0</Y>
+                </Label>
+                <PublicFlag>true</PublicFlag>
+                <PresentationFlag>true</PresentationFlag>
+                <ShowLabel>false</ShowLabel>
+                <DrawMode>SHAPE_DRAW_2D</DrawMode>
+                <EmbeddedIcon>false</EmbeddedIcon>
+                <Z>0</Z>
+                <Rotation>0.0</Rotation>
+                <Color>-1</Color>
+                <Text><![CDATA[NeuroSim]]></Text>
+                <Font>
+                  <Name><![CDATA[SansSerif]]></Name>
+                  <Size>28</Size>
+                  <Style>1</Style>
+                </Font>
+                <Alignment>LEFT</Alignment>
+              </Text>
+              <Text>
+                <Id>1798170100032</Id>
+                <Name><![CDATA[subtitle]]></Name>
+                <X>227</X>
+                <Y>28</Y>
+                <Label>
+                  <X>12</X>
+                  <Y>0</Y>
+                </Label>
+                <PublicFlag>true</PublicFlag>
+                <PresentationFlag>true</PresentationFlag>
+                <ShowLabel>false</ShowLabel>
+                <DrawMode>SHAPE_DRAW_2D</DrawMode>
+                <EmbeddedIcon>false</EmbeddedIcon>
+                <Z>0</Z>
+                <Rotation>0.0</Rotation>
+                <Color>-4730405</Color>
+                <Text><![CDATA[Управление светофорами]]></Text>
+                <Font>
+                  <Name><![CDATA[SansSerif]]></Name>
+                  <Size>16</Size>
+                  <Style>0</Style>
+                </Font>
+                <Alignment>LEFT</Alignment>
+              </Text>
+              <Text>
+                <Id>1798170100033</Id>
+                <Name><![CDATA[scenario]]></Name>
+                <X>545</X>
+                <Y>28</Y>
+                <Label>
+                  <X>12</X>
+                  <Y>0</Y>
+                </Label>
+                <PublicFlag>true</PublicFlag>
+                <PresentationFlag>true</PresentationFlag>
+                <ShowLabel>false</ShowLabel>
+                <DrawMode>SHAPE_DRAW_2D</DrawMode>
+                <EmbeddedIcon>false</EmbeddedIcon>
+                <Z>0</Z>
+                <Rotation>0.0</Rotation>
+                <Color>-2956310</Color>
+                <Text><![CDATA[Сеть 2 × 2]]></Text>
+                <TextCode><![CDATA[traffic == null ? "—" : (gridRows + " × " + gridCols + "     /     Seed " + scenarioSeed)]]></TextCode>
+                <Font>
+                  <Name><![CDATA[SansSerif]]></Name>
+                  <Size>15</Size>
+                  <Style>0</Style>
+                </Font>
+                <Alignment>LEFT</Alignment>
+              </Text>
+              <Text>
+                <Id>1798170100034</Id>
+                <Name><![CDATA[clockLabel]]></Name>
+                <X>850</X>
+                <Y>23</Y>
+                <Label>
+                  <X>12</X>
+                  <Y>0</Y>
+                </Label>
+                <PublicFlag>true</PublicFlag>
+                <PresentationFlag>true</PresentationFlag>
+                <ShowLabel>false</ShowLabel>
+                <DrawMode>SHAPE_DRAW_2D</DrawMode>
+                <EmbeddedIcon>false</EmbeddedIcon>
+                <Z>0</Z>
+                <Rotation>0.0</Rotation>
+                <Color>-9178931</Color>
+                <Text><![CDATA[0 / 240 с]]></Text>
+                <TextCode><![CDATA[traffic == null ? "—" : (traffic.t + " / " + horizon + " с")]]></TextCode>
+                <Font>
+                  <Name><![CDATA[SansSerif]]></Name>
+                  <Size>21</Size>
+                  <Style>1</Style>
+                </Font>
+                <Alignment>LEFT</Alignment>
+              </Text>
+              <Rectangle>
+                <Id>1798170100035</Id>
+                <Name><![CDATA[mapBase]]></Name>
+                <X>0</X>
+                <Y>78</Y>
+                <Label>
+                  <X>12</X>
+                  <Y>0</Y>
+                </Label>
+                <PublicFlag>true</PublicFlag>
+                <PresentationFlag>true</PresentationFlag>
+                <ShowLabel>false</ShowLabel>
+                <DrawMode>SHAPE_DRAW_2D</DrawMode>
+                <EmbeddedIcon>false</EmbeddedIcon>
+                <Z>0</Z>
+                <ZHeight>0</ZHeight>
+                <LineWidth>1</LineWidth>
+                <LineColor/>
+                <LineMaterial>null</LineMaterial>
+                <LineStyle>SOLID</LineStyle>
+                <Width>696</Width>
+                <Height>520</Height>
+                <Rotation>0.0</Rotation>
+                <FillColor>-1839633</FillColor>
+                <FillMaterial>null</FillMaterial>
+              </Rectangle>
+              <Rectangle>
+                <Id>1798170100036</Id>
+                <Name><![CDATA[footer]]></Name>
+                <X>0</X>
+                <Y>598</Y>
+                <Label>
+                  <X>12</X>
+                  <Y>0</Y>
+                </Label>
+                <PublicFlag>true</PublicFlag>
+                <PresentationFlag>true</PresentationFlag>
+                <ShowLabel>false</ShowLabel>
+                <DrawMode>SHAPE_DRAW_2D</DrawMode>
+                <EmbeddedIcon>false</EmbeddedIcon>
+                <Z>0</Z>
+                <ZHeight>0</ZHeight>
+                <LineWidth>1</LineWidth>
+                <LineColor/>
+                <LineMaterial>null</LineMaterial>
+                <LineStyle>SOLID</LineStyle>
+                <Width>696</Width>
+                <Height>92</Height>
+                <Rotation>0.0</Rotation>
+                <FillColor>-14401967</FillColor>
+                <FillMaterial>null</FillMaterial>
+              </Rectangle>
+              <Rectangle>
+                <Id>1798170100037</Id>
+                <Name><![CDATA[moving]]></Name>
+                <X>27</X>
+                <Y>624</Y>
+                <Label>
+                  <X>12</X>
+                  <Y>0</Y>
+                </Label>
+                <PublicFlag>true</PublicFlag>
+                <PresentationFlag>true</PresentationFlag>
+                <ShowLabel>false</ShowLabel>
+                <DrawMode>SHAPE_DRAW_2D</DrawMode>
+                <EmbeddedIcon>false</EmbeddedIcon>
+                <Z>0</Z>
+                <ZHeight>0</ZHeight>
+                <LineWidth>1</LineWidth>
+                <LineColor/>
+                <LineMaterial>null</LineMaterial>
+                <LineStyle>SOLID</LineStyle>
+                <Width>13</Width>
+                <Height>9</Height>
+                <Rotation>0.0</Rotation>
+                <FillColor>-656385</FillColor>
+                <FillMaterial>null</FillMaterial>
+              </Rectangle>
+              <Text>
+                <Id>1798170100038</Id>
+                <Name><![CDATA[movingKey]]></Name>
+                <X>48</X>
+                <Y>618</Y>
+                <Label>
+                  <X>12</X>
+                  <Y>0</Y>
+                </Label>
+                <PublicFlag>true</PublicFlag>
+                <PresentationFlag>true</PresentationFlag>
+                <ShowLabel>false</ShowLabel>
+                <DrawMode>SHAPE_DRAW_2D</DrawMode>
+                <EmbeddedIcon>false</EmbeddedIcon>
+                <Z>0</Z>
+                <Rotation>0.0</Rotation>
+                <Color>-656385</Color>
+                <Text><![CDATA[В пути]]></Text>
+                <Font>
+                  <Name><![CDATA[SansSerif]]></Name>
+                  <Size>13</Size>
+                  <Style>0</Style>
+                </Font>
+                <Alignment>LEFT</Alignment>
+              </Text>
+              <Rectangle>
+                <Id>1798170100039</Id>
+                <Name><![CDATA[waiting]]></Name>
+                <X>156</X>
+                <Y>624</Y>
+                <Label>
+                  <X>12</X>
+                  <Y>0</Y>
+                </Label>
+                <PublicFlag>true</PublicFlag>
+                <PresentationFlag>true</PresentationFlag>
+                <ShowLabel>false</ShowLabel>
+                <DrawMode>SHAPE_DRAW_2D</DrawMode>
+                <EmbeddedIcon>false</EmbeddedIcon>
+                <Z>0</Z>
+                <ZHeight>0</ZHeight>
+                <LineWidth>1</LineWidth>
+                <LineColor/>
+                <LineMaterial>null</LineMaterial>
+                <LineStyle>SOLID</LineStyle>
+                <Width>13</Width>
+                <Height>9</Height>
+                <Rotation>0.0</Rotation>
+                <FillColor>-8595457</FillColor>
+                <FillMaterial>null</FillMaterial>
+              </Rectangle>
+              <Text>
+                <Id>1798170100040</Id>
+                <Name><![CDATA[waitingKey]]></Name>
+                <X>177</X>
+                <Y>618</Y>
+                <Label>
+                  <X>12</X>
+                  <Y>0</Y>
+                </Label>
+                <PublicFlag>true</PublicFlag>
+                <PresentationFlag>true</PresentationFlag>
+                <ShowLabel>false</ShowLabel>
+                <DrawMode>SHAPE_DRAW_2D</DrawMode>
+                <EmbeddedIcon>false</EmbeddedIcon>
+                <Z>0</Z>
+                <Rotation>0.0</Rotation>
+                <Color>-656385</Color>
+                <Text><![CDATA[Ожидает]]></Text>
+                <Font>
+                  <Name><![CDATA[SansSerif]]></Name>
+                  <Size>13</Size>
+                  <Style>0</Style>
+                </Font>
+                <Alignment>LEFT</Alignment>
+              </Text>
+              <Rectangle>
+                <Id>1798170100041</Id>
+                <Name><![CDATA[allowed]]></Name>
+                <X>285</X>
+                <Y>624</Y>
+                <Label>
+                  <X>12</X>
+                  <Y>0</Y>
+                </Label>
+                <PublicFlag>true</PublicFlag>
+                <PresentationFlag>true</PresentationFlag>
+                <ShowLabel>false</ShowLabel>
+                <DrawMode>SHAPE_DRAW_2D</DrawMode>
+                <EmbeddedIcon>false</EmbeddedIcon>
+                <Z>0</Z>
+                <ZHeight>0</ZHeight>
+                <LineWidth>1</LineWidth>
+                <LineColor/>
+                <LineMaterial>null</LineMaterial>
+                <LineStyle>SOLID</LineStyle>
+                <Width>13</Width>
+                <Height>9</Height>
+                <Rotation>0.0</Rotation>
+                <FillColor>-12521813</FillColor>
+                <FillMaterial>null</FillMaterial>
+              </Rectangle>
+              <Text>
+                <Id>1798170100042</Id>
+                <Name><![CDATA[allowedKey]]></Name>
+                <X>306</X>
+                <Y>618</Y>
+                <Label>
+                  <X>12</X>
+                  <Y>0</Y>
+                </Label>
+                <PublicFlag>true</PublicFlag>
+                <PresentationFlag>true</PresentationFlag>
+                <ShowLabel>false</ShowLabel>
+                <DrawMode>SHAPE_DRAW_2D</DrawMode>
+                <EmbeddedIcon>false</EmbeddedIcon>
+                <Z>0</Z>
+                <Rotation>0.0</Rotation>
+                <Color>-656385</Color>
+                <Text><![CDATA[Проезд]]></Text>
+                <Font>
+                  <Name><![CDATA[SansSerif]]></Name>
+                  <Size>13</Size>
+                  <Style>0</Style>
+                </Font>
+                <Alignment>LEFT</Alignment>
+              </Text>
+              <Rectangle>
+                <Id>1798170100043</Id>
+                <Name><![CDATA[closed]]></Name>
+                <X>414</X>
+                <Y>624</Y>
+                <Label>
+                  <X>12</X>
+                  <Y>0</Y>
+                </Label>
+                <PublicFlag>true</PublicFlag>
+                <PresentationFlag>true</PresentationFlag>
+                <ShowLabel>false</ShowLabel>
+                <DrawMode>SHAPE_DRAW_2D</DrawMode>
+                <EmbeddedIcon>false</EmbeddedIcon>
+                <Z>0</Z>
+                <ZHeight>0</ZHeight>
+                <LineWidth>1</LineWidth>
+                <LineColor/>
+                <LineMaterial>null</LineMaterial>
+                <LineStyle>SOLID</LineStyle>
+                <Width>13</Width>
+                <Height>9</Height>
+                <Rotation>0.0</Rotation>
+                <FillColor>-38045</FillColor>
+                <FillMaterial>null</FillMaterial>
+              </Rectangle>
+              <Text>
+                <Id>1798170100044</Id>
+                <Name><![CDATA[closedKey]]></Name>
+                <X>435</X>
+                <Y>618</Y>
+                <Label>
+                  <X>12</X>
+                  <Y>0</Y>
+                </Label>
+                <PublicFlag>true</PublicFlag>
+                <PresentationFlag>true</PresentationFlag>
+                <ShowLabel>false</ShowLabel>
+                <DrawMode>SHAPE_DRAW_2D</DrawMode>
+                <EmbeddedIcon>false</EmbeddedIcon>
+                <Z>0</Z>
+                <Rotation>0.0</Rotation>
+                <Color>-656385</Color>
+                <Text><![CDATA[Стоп]]></Text>
+                <Font>
+                  <Name><![CDATA[SansSerif]]></Name>
+                  <Size>13</Size>
+                  <Style>0</Style>
+                </Font>
+                <Alignment>LEFT</Alignment>
+              </Text>
+              <Rectangle>
+                <Id>1798170100045</Id>
+                <Name><![CDATA[blocked]]></Name>
+                <X>543</X>
+                <Y>624</Y>
+                <Label>
+                  <X>12</X>
+                  <Y>0</Y>
+                </Label>
+                <PublicFlag>true</PublicFlag>
+                <PresentationFlag>true</PresentationFlag>
+                <ShowLabel>false</ShowLabel>
+                <DrawMode>SHAPE_DRAW_2D</DrawMode>
+                <EmbeddedIcon>false</EmbeddedIcon>
+                <Z>0</Z>
+                <ZHeight>0</ZHeight>
+                <LineWidth>1</LineWidth>
+                <LineColor/>
+                <LineMaterial>null</LineMaterial>
+                <LineStyle>SOLID</LineStyle>
+                <Width>13</Width>
+                <Height>9</Height>
+                <Rotation>0.0</Rotation>
+                <FillColor>-637305</FillColor>
+                <FillMaterial>null</FillMaterial>
+              </Rectangle>
+              <Text>
+                <Id>1798170100046</Id>
+                <Name><![CDATA[blockedKey]]></Name>
+                <X>564</X>
+                <Y>618</Y>
+                <Label>
+                  <X>12</X>
+                  <Y>0</Y>
+                </Label>
+                <PublicFlag>true</PublicFlag>
+                <PresentationFlag>true</PresentationFlag>
+                <ShowLabel>false</ShowLabel>
+                <DrawMode>SHAPE_DRAW_2D</DrawMode>
+                <EmbeddedIcon>false</EmbeddedIcon>
+                <Z>0</Z>
+                <Rotation>0.0</Rotation>
+                <Color>-656385</Color>
+                <Text><![CDATA[Инцидент]]></Text>
+                <Font>
+                  <Name><![CDATA[SansSerif]]></Name>
+                  <Size>13</Size>
+                  <Style>0</Style>
+                </Font>
+                <Alignment>LEFT</Alignment>
+              </Text>
+              <Text>
+                <Id>1798170100047</Id>
+                <Name><![CDATA[queueKey]]></Name>
+                <X>27</X>
+                <Y>650</Y>
+                <Label>
+                  <X>12</X>
+                  <Y>0</Y>
+                </Label>
+                <PublicFlag>true</PublicFlag>
+                <PresentationFlag>true</PresentationFlag>
+                <ShowLabel>false</ShowLabel>
+                <DrawMode>SHAPE_DRAW_2D</DrawMode>
+                <EmbeddedIcon>false</EmbeddedIcon>
+                <Z>0</Z>
+                <Rotation>0.0</Rotation>
+                <Color>-4730405</Color>
+                <Text><![CDATA[Число у стоп-линии — очередь с учётом машин за границей сети.]]></Text>
+                <Font>
+                  <Name><![CDATA[SansSerif]]></Name>
+                  <Size>13</Size>
+                  <Style>0</Style>
+                </Font>
+                <Alignment>LEFT</Alignment>
+              </Text>
+              <Text>
+                <Id>1798170100048</Id>
+                <Name><![CDATA[modeLabel]]></Name>
+                <X>728</X>
+                <Y>104</Y>
+                <Label>
+                  <X>12</X>
+                  <Y>0</Y>
+                </Label>
+                <PublicFlag>true</PublicFlag>
+                <PresentationFlag>true</PresentationFlag>
+                <ShowLabel>false</ShowLabel>
+                <DrawMode>SHAPE_DRAW_2D</DrawMode>
+                <EmbeddedIcon>false</EmbeddedIcon>
+                <Z>0</Z>
+                <Rotation>0.0</Rotation>
+                <Color>-11243392</Color>
+                <Text><![CDATA[РЕЖИМ УПРАВЛЕНИЯ]]></Text>
+                <Font>
+                  <Name><![CDATA[SansSerif]]></Name>
+                  <Size>12</Size>
+                  <Style>1</Style>
+                </Font>
+                <Alignment>LEFT</Alignment>
+              </Text>
+              <Text>
+                <Id>1798170100049</Id>
+                <Name><![CDATA[currentMode]]></Name>
+                <X>728</X>
+                <Y>126</Y>
+                <Label>
+                  <X>12</X>
+                  <Y>0</Y>
+                </Label>
+                <PublicFlag>true</PublicFlag>
+                <PresentationFlag>true</PresentationFlag>
+                <ShowLabel>false</ShowLabel>
+                <DrawMode>SHAPE_DRAW_2D</DrawMode>
+                <EmbeddedIcon>false</EmbeddedIcon>
+                <Z>0</Z>
+                <Rotation>0.0</Rotation>
+                <Color>-15700368</Color>
+                <Text><![CDATA[Адаптивный]]></Text>
+                <TextCode><![CDATA[traffic == null ? "—" : ("fixed".equals(modeName) ? "Фиксированный" : "multi".equals(modeName) ? "Локальные агенты" : "Адаптивный")]]></TextCode>
+                <Font>
+                  <Name><![CDATA[SansSerif]]></Name>
+                  <Size>22</Size>
+                  <Style>1</Style>
+                </Font>
+                <Alignment>LEFT</Alignment>
+              </Text>
+              <Control Type="Button">
+                <EmbeddedIcon>false</EmbeddedIcon>
+                <Id>1798170100050</Id>
+                <Name><![CDATA[selectadaptive]]></Name>
+                <X>728</X>
+                <Y>169</Y>
+                <Label>
+                  <X>12</X>
+                  <Y>0</Y>
+                </Label>
+                <PublicFlag>true</PublicFlag>
+                <PresentationFlag>true</PresentationFlag>
+                <ShowLabel>false</ShowLabel>
+                <DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+                <BasicProperties Width="112" Height="34">
+                  <EmbeddedIcon>false</EmbeddedIcon>
+                  <TextColor/>
+                  <Enabled>true</Enabled>
+                  <ActionCode><![CDATA[modeName = "adaptive";]]></ActionCode>
+                </BasicProperties>
+                <ExtendedProperties>
+                  <Font Name="SansSerif" Size="13" Style="0"/>
+                  <LabelText><![CDATA[Адаптивный]]></LabelText>
+                </ExtendedProperties>
+              </Control>
+              <Control Type="Button">
+                <EmbeddedIcon>false</EmbeddedIcon>
+                <Id>1798170100051</Id>
+                <Name><![CDATA[selectfixed]]></Name>
+                <X>846</X>
+                <Y>169</Y>
+                <Label>
+                  <X>12</X>
+                  <Y>0</Y>
+                </Label>
+                <PublicFlag>true</PublicFlag>
+                <PresentationFlag>true</PresentationFlag>
+                <ShowLabel>false</ShowLabel>
+                <DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+                <BasicProperties Width="122" Height="34">
+                  <EmbeddedIcon>false</EmbeddedIcon>
+                  <TextColor/>
+                  <Enabled>true</Enabled>
+                  <ActionCode><![CDATA[modeName = "fixed";]]></ActionCode>
+                </BasicProperties>
+                <ExtendedProperties>
+                  <Font Name="SansSerif" Size="13" Style="0"/>
+                  <LabelText><![CDATA[Фиксированный]]></LabelText>
+                </ExtendedProperties>
+              </Control>
+              <Control Type="Button">
+                <EmbeddedIcon>false</EmbeddedIcon>
+                <Id>1798170100052</Id>
+                <Name><![CDATA[selectmulti]]></Name>
+                <X>974</X>
+                <Y>169</Y>
+                <Label>
+                  <X>12</X>
+                  <Y>0</Y>
+                </Label>
+                <PublicFlag>true</PublicFlag>
+                <PresentationFlag>true</PresentationFlag>
+                <ShowLabel>false</ShowLabel>
+                <DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+                <BasicProperties Width="78" Height="34">
+                  <EmbeddedIcon>false</EmbeddedIcon>
+                  <TextColor/>
+                  <Enabled>true</Enabled>
+                  <ActionCode><![CDATA[modeName = "multi";]]></ActionCode>
+                </BasicProperties>
+                <ExtendedProperties>
+                  <Font Name="SansSerif" Size="13" Style="0"/>
+                  <LabelText><![CDATA[Агенты]]></LabelText>
+                </ExtendedProperties>
+              </Control>
+              <Rectangle>
+                <Id>1798170100053</Id>
+                <Name><![CDATA[separator]]></Name>
+                <X>728</X>
+                <Y>222</Y>
+                <Label>
+                  <X>12</X>
+                  <Y>0</Y>
+                </Label>
+                <PublicFlag>true</PublicFlag>
+                <PresentationFlag>true</PresentationFlag>
+                <ShowLabel>false</ShowLabel>
+                <DrawMode>SHAPE_DRAW_2D</DrawMode>
+                <EmbeddedIcon>false</EmbeddedIcon>
+                <Z>0</Z>
+                <ZHeight>0</ZHeight>
+                <LineWidth>1</LineWidth>
+                <LineColor/>
+                <LineMaterial>null</LineMaterial>
+                <LineStyle>SOLID</LineStyle>
+                <Width>324</Width>
+                <Height>1</Height>
+                <Rotation>0.0</Rotation>
+                <FillColor>-3220254</FillColor>
+                <FillMaterial>null</FillMaterial>
+              </Rectangle>
+              <Text>
+                <Id>1798170100054</Id>
+                <Name><![CDATA[waitLabel]]></Name>
+                <X>728</X>
+                <Y>238</Y>
+                <Label>
+                  <X>12</X>
+                  <Y>0</Y>
+                </Label>
+                <PublicFlag>true</PublicFlag>
+                <PresentationFlag>true</PresentationFlag>
+                <ShowLabel>false</ShowLabel>
+                <DrawMode>SHAPE_DRAW_2D</DrawMode>
+                <EmbeddedIcon>false</EmbeddedIcon>
+                <Z>0</Z>
+                <Rotation>0.0</Rotation>
+                <Color>-11243392</Color>
+                <Text><![CDATA[Ожидание, с]]></Text>
+                <Font>
+                  <Name><![CDATA[SansSerif]]></Name>
+                  <Size>14</Size>
+                  <Style>0</Style>
+                </Font>
+                <Alignment>LEFT</Alignment>
+              </Text>
+              <Text>
+                <Id>1798170100055</Id>
+                <Name><![CDATA[waitValue]]></Name>
+                <X>728</X>
+                <Y>257</Y>
+                <Label>
+                  <X>12</X>
+                  <Y>0</Y>
+                </Label>
+                <PublicFlag>true</PublicFlag>
+                <PresentationFlag>true</PresentationFlag>
+                <ShowLabel>false</ShowLabel>
+                <DrawMode>SHAPE_DRAW_2D</DrawMode>
+                <EmbeddedIcon>false</EmbeddedIcon>
+                <Z>0</Z>
+                <Rotation>0.0</Rotation>
+                <Color>-15255992</Color>
+                <Text><![CDATA[0]]></Text>
+                <TextCode><![CDATA[traffic == null ? "—" : (String.format(java.util.Locale.US, "%.1f", traffic.metrics()[0]))]]></TextCode>
+                <Font>
+                  <Name><![CDATA[SansSerif]]></Name>
+                  <Size>23</Size>
+                  <Style>1</Style>
+                </Font>
+                <Alignment>LEFT</Alignment>
+              </Text>
+              <Text>
+                <Id>1798170100056</Id>
+                <Name><![CDATA[queueLabel]]></Name>
+                <X>900</X>
+                <Y>238</Y>
+                <Label>
+                  <X>12</X>
+                  <Y>0</Y>
+                </Label>
+                <PublicFlag>true</PublicFlag>
+                <PresentationFlag>true</PresentationFlag>
+                <ShowLabel>false</ShowLabel>
+                <DrawMode>SHAPE_DRAW_2D</DrawMode>
+                <EmbeddedIcon>false</EmbeddedIcon>
+                <Z>0</Z>
+                <Rotation>0.0</Rotation>
+                <Color>-11243392</Color>
+                <Text><![CDATA[Ср. очередь]]></Text>
+                <Font>
+                  <Name><![CDATA[SansSerif]]></Name>
+                  <Size>14</Size>
+                  <Style>0</Style>
+                </Font>
+                <Alignment>LEFT</Alignment>
+              </Text>
+              <Text>
+                <Id>1798170100057</Id>
+                <Name><![CDATA[queueValue]]></Name>
+                <X>900</X>
+                <Y>257</Y>
+                <Label>
+                  <X>12</X>
+                  <Y>0</Y>
+                </Label>
+                <PublicFlag>true</PublicFlag>
+                <PresentationFlag>true</PresentationFlag>
+                <ShowLabel>false</ShowLabel>
+                <DrawMode>SHAPE_DRAW_2D</DrawMode>
+                <EmbeddedIcon>false</EmbeddedIcon>
+                <Z>0</Z>
+                <Rotation>0.0</Rotation>
+                <Color>-15255992</Color>
+                <Text><![CDATA[0]]></Text>
+                <TextCode><![CDATA[traffic == null ? "—" : (String.format(java.util.Locale.US, "%.1f", traffic.metrics()[1]))]]></TextCode>
+                <Font>
+                  <Name><![CDATA[SansSerif]]></Name>
+                  <Size>23</Size>
+                  <Style>1</Style>
+                </Font>
+                <Alignment>LEFT</Alignment>
+              </Text>
+              <Text>
+                <Id>1798170100058</Id>
+                <Name><![CDATA[throughputLabel]]></Name>
+                <X>728</X>
+                <Y>303</Y>
+                <Label>
+                  <X>12</X>
+                  <Y>0</Y>
+                </Label>
+                <PublicFlag>true</PublicFlag>
+                <PresentationFlag>true</PresentationFlag>
+                <ShowLabel>false</ShowLabel>
+                <DrawMode>SHAPE_DRAW_2D</DrawMode>
+                <EmbeddedIcon>false</EmbeddedIcon>
+                <Z>0</Z>
+                <Rotation>0.0</Rotation>
+                <Color>-11243392</Color>
+                <Text><![CDATA[Поток, авт/ч]]></Text>
+                <Font>
+                  <Name><![CDATA[SansSerif]]></Name>
+                  <Size>14</Size>
+                  <Style>0</Style>
+                </Font>
+                <Alignment>LEFT</Alignment>
+              </Text>
+              <Text>
+                <Id>1798170100059</Id>
+                <Name><![CDATA[throughputValue]]></Name>
+                <X>728</X>
+                <Y>322</Y>
+                <Label>
+                  <X>12</X>
+                  <Y>0</Y>
+                </Label>
+                <PublicFlag>true</PublicFlag>
+                <PresentationFlag>true</PresentationFlag>
+                <ShowLabel>false</ShowLabel>
+                <DrawMode>SHAPE_DRAW_2D</DrawMode>
+                <EmbeddedIcon>false</EmbeddedIcon>
+                <Z>0</Z>
+                <Rotation>0.0</Rotation>
+                <Color>-15255992</Color>
+                <Text><![CDATA[0]]></Text>
+                <TextCode><![CDATA[traffic == null ? "—" : (String.format(java.util.Locale.US, "%.0f", traffic.metrics()[2]))]]></TextCode>
+                <Font>
+                  <Name><![CDATA[SansSerif]]></Name>
+                  <Size>23</Size>
+                  <Style>1</Style>
+                </Font>
+                <Alignment>LEFT</Alignment>
+              </Text>
+              <Text>
+                <Id>1798170100060</Id>
+                <Name><![CDATA[travelLabel]]></Name>
+                <X>900</X>
+                <Y>303</Y>
+                <Label>
+                  <X>12</X>
+                  <Y>0</Y>
+                </Label>
+                <PublicFlag>true</PublicFlag>
+                <PresentationFlag>true</PresentationFlag>
+                <ShowLabel>false</ShowLabel>
+                <DrawMode>SHAPE_DRAW_2D</DrawMode>
+                <EmbeddedIcon>false</EmbeddedIcon>
+                <Z>0</Z>
+                <Rotation>0.0</Rotation>
+                <Color>-11243392</Color>
+                <Text><![CDATA[Время в пути, с]]></Text>
+                <Font>
+                  <Name><![CDATA[SansSerif]]></Name>
+                  <Size>14</Size>
+                  <Style>0</Style>
+                </Font>
+                <Alignment>LEFT</Alignment>
+              </Text>
+              <Text>
+                <Id>1798170100061</Id>
+                <Name><![CDATA[travelValue]]></Name>
+                <X>900</X>
+                <Y>322</Y>
+                <Label>
+                  <X>12</X>
+                  <Y>0</Y>
+                </Label>
+                <PublicFlag>true</PublicFlag>
+                <PresentationFlag>true</PresentationFlag>
+                <ShowLabel>false</ShowLabel>
+                <DrawMode>SHAPE_DRAW_2D</DrawMode>
+                <EmbeddedIcon>false</EmbeddedIcon>
+                <Z>0</Z>
+                <Rotation>0.0</Rotation>
+                <Color>-15255992</Color>
+                <Text><![CDATA[0]]></Text>
+                <TextCode><![CDATA[traffic == null ? "—" : (String.format(java.util.Locale.US, "%.1f", traffic.metrics()[3]))]]></TextCode>
+                <Font>
+                  <Name><![CDATA[SansSerif]]></Name>
+                  <Size>23</Size>
+                  <Style>1</Style>
+                </Font>
+                <Alignment>LEFT</Alignment>
+              </Text>
+              <Text>
+                <Id>1798170100062</Id>
+                <Name><![CDATA[completionLabel]]></Name>
+                <X>728</X>
+                <Y>368</Y>
+                <Label>
+                  <X>12</X>
+                  <Y>0</Y>
+                </Label>
+                <PublicFlag>true</PublicFlag>
+                <PresentationFlag>true</PresentationFlag>
+                <ShowLabel>false</ShowLabel>
+                <DrawMode>SHAPE_DRAW_2D</DrawMode>
+                <EmbeddedIcon>false</EmbeddedIcon>
+                <Z>0</Z>
+                <Rotation>0.0</Rotation>
+                <Color>-11243392</Color>
+                <Text><![CDATA[Завершено, %]]></Text>
+                <Font>
+                  <Name><![CDATA[SansSerif]]></Name>
+                  <Size>14</Size>
+                  <Style>0</Style>
+                </Font>
+                <Alignment>LEFT</Alignment>
+              </Text>
+              <Text>
+                <Id>1798170100063</Id>
+                <Name><![CDATA[completionValue]]></Name>
+                <X>728</X>
+                <Y>387</Y>
+                <Label>
+                  <X>12</X>
+                  <Y>0</Y>
+                </Label>
+                <PublicFlag>true</PublicFlag>
+                <PresentationFlag>true</PresentationFlag>
+                <ShowLabel>false</ShowLabel>
+                <DrawMode>SHAPE_DRAW_2D</DrawMode>
+                <EmbeddedIcon>false</EmbeddedIcon>
+                <Z>0</Z>
+                <Rotation>0.0</Rotation>
+                <Color>-15255992</Color>
+                <Text><![CDATA[0]]></Text>
+                <TextCode><![CDATA[traffic == null ? "—" : (String.format(java.util.Locale.US, "%.1f", traffic.metrics()[4]))]]></TextCode>
+                <Font>
+                  <Name><![CDATA[SansSerif]]></Name>
+                  <Size>23</Size>
+                  <Style>1</Style>
+                </Font>
+                <Alignment>LEFT</Alignment>
+              </Text>
+              <Text>
+                <Id>1798170100064</Id>
+                <Name><![CDATA[changesLabel]]></Name>
+                <X>900</X>
+                <Y>368</Y>
+                <Label>
+                  <X>12</X>
+                  <Y>0</Y>
+                </Label>
+                <PublicFlag>true</PublicFlag>
+                <PresentationFlag>true</PresentationFlag>
+                <ShowLabel>false</ShowLabel>
+                <DrawMode>SHAPE_DRAW_2D</DrawMode>
+                <EmbeddedIcon>false</EmbeddedIcon>
+                <Z>0</Z>
+                <Rotation>0.0</Rotation>
+                <Color>-11243392</Color>
+                <Text><![CDATA[Переключения]]></Text>
+                <Font>
+                  <Name><![CDATA[SansSerif]]></Name>
+                  <Size>14</Size>
+                  <Style>0</Style>
+                </Font>
+                <Alignment>LEFT</Alignment>
+              </Text>
+              <Text>
+                <Id>1798170100065</Id>
+                <Name><![CDATA[changesValue]]></Name>
+                <X>900</X>
+                <Y>387</Y>
+                <Label>
+                  <X>12</X>
+                  <Y>0</Y>
+                </Label>
+                <PublicFlag>true</PublicFlag>
+                <PresentationFlag>true</PresentationFlag>
+                <ShowLabel>false</ShowLabel>
+                <DrawMode>SHAPE_DRAW_2D</DrawMode>
+                <EmbeddedIcon>false</EmbeddedIcon>
+                <Z>0</Z>
+                <Rotation>0.0</Rotation>
+                <Color>-15255992</Color>
+                <Text><![CDATA[0]]></Text>
+                <TextCode><![CDATA[traffic == null ? "—" : (String.format(java.util.Locale.US, "%.0f", traffic.metrics()[5]))]]></TextCode>
+                <Font>
+                  <Name><![CDATA[SansSerif]]></Name>
+                  <Size>23</Size>
+                  <Style>1</Style>
+                </Font>
+                <Alignment>LEFT</Alignment>
+              </Text>
+              <Rectangle>
+                <Id>1798170100066</Id>
+                <Name><![CDATA[separatorTwo]]></Name>
+                <X>728</X>
+                <Y>439</Y>
+                <Label>
+                  <X>12</X>
+                  <Y>0</Y>
+                </Label>
+                <PublicFlag>true</PublicFlag>
+                <PresentationFlag>true</PresentationFlag>
+                <ShowLabel>false</ShowLabel>
+                <DrawMode>SHAPE_DRAW_2D</DrawMode>
+                <EmbeddedIcon>false</EmbeddedIcon>
+                <Z>0</Z>
+                <ZHeight>0</ZHeight>
+                <LineWidth>1</LineWidth>
+                <LineColor/>
+                <LineMaterial>null</LineMaterial>
+                <LineStyle>SOLID</LineStyle>
+                <Width>324</Width>
+                <Height>1</Height>
+                <Rotation>0.0</Rotation>
+                <FillColor>-3220254</FillColor>
+                <FillMaterial>null</FillMaterial>
+              </Rectangle>
+              <Text>
+                <Id>1798170100067</Id>
+                <Name><![CDATA[queuePlotTitle]]></Name>
+                <X>728</X>
+                <Y>454</Y>
+                <Label>
+                  <X>12</X>
+                  <Y>0</Y>
+                </Label>
+                <PublicFlag>true</PublicFlag>
+                <PresentationFlag>true</PresentationFlag>
+                <ShowLabel>false</ShowLabel>
+                <DrawMode>SHAPE_DRAW_2D</DrawMode>
+                <EmbeddedIcon>false</EmbeddedIcon>
+                <Z>0</Z>
+                <Rotation>0.0</Rotation>
+                <Color>-15255992</Color>
+                <Text><![CDATA[Очередь за последние 60 с]]></Text>
+                <Font>
+                  <Name><![CDATA[SansSerif]]></Name>
+                  <Size>14</Size>
+                  <Style>1</Style>
+                </Font>
+                <Alignment>LEFT</Alignment>
+              </Text>
+              <Text>
+                <Id>1798170100068</Id>
+                <Name><![CDATA[queueNow]]></Name>
+                <X>964</X>
+                <Y>454</Y>
+                <Label>
+                  <X>12</X>
+                  <Y>0</Y>
+                </Label>
+                <PublicFlag>true</PublicFlag>
+                <PresentationFlag>true</PresentationFlag>
+                <ShowLabel>false</ShowLabel>
+                <DrawMode>SHAPE_DRAW_2D</DrawMode>
+                <EmbeddedIcon>false</EmbeddedIcon>
+                <Z>0</Z>
+                <Rotation>0.0</Rotation>
+                <Color>-15700368</Color>
+                <Text><![CDATA[0 авто]]></Text>
+                <TextCode><![CDATA[traffic == null ? "—" : (traffic.queued + " авто")]]></TextCode>
+                <Font>
+                  <Name><![CDATA[SansSerif]]></Name>
+                  <Size>13</Size>
+                  <Style>1</Style>
+                </Font>
+                <Alignment>LEFT</Alignment>
+              </Text>
+              <Text>
+                <Id>1798170100069</Id>
+                <Name><![CDATA[summary]]></Name>
+                <X>728</X>
+                <Y>569</Y>
+                <Label>
+                  <X>12</X>
+                  <Y>0</Y>
+                </Label>
+                <PublicFlag>true</PublicFlag>
+                <PresentationFlag>true</PresentationFlag>
+                <ShowLabel>false</ShowLabel>
+                <DrawMode>SHAPE_DRAW_2D</DrawMode>
+                <EmbeddedIcon>false</EmbeddedIcon>
+                <Z>0</Z>
+                <Rotation>0.0</Rotation>
+                <Color>-15255992</Color>
+                <Text><![CDATA[Завершили поездку]]></Text>
+                <TextCode><![CDATA[traffic == null ? "—" : ("Завершили поездку   " + traffic.completed + " из " + traffic.generated)]]></TextCode>
+                <Font>
+                  <Name><![CDATA[SansSerif]]></Name>
+                  <Size>14</Size>
+                  <Style>0</Style>
+                </Font>
+                <Alignment>LEFT</Alignment>
+              </Text>
+              <Control Type="Button">
+                <EmbeddedIcon>false</EmbeddedIcon>
+                <Id>1798170100070</Id>
+                <Name><![CDATA[northIncident]]></Name>
+                <X>728</X>
+                <Y>609</Y>
+                <Label>
+                  <X>12</X>
+                  <Y>0</Y>
+                </Label>
+                <PublicFlag>true</PublicFlag>
+                <PresentationFlag>true</PresentationFlag>
+                <ShowLabel>false</ShowLabel>
+                <DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+                <BasicProperties Width="324" Height="34">
+                  <EmbeddedIcon>false</EmbeddedIcon>
+                  <TextColor/>
+                  <Enabled>true</Enabled>
+                  <ActionCode><![CDATA[traffic.incident(0, 0, 15); displayMap.refresh();]]></ActionCode>
+                </BasicProperties>
+                <ExtendedProperties>
+                  <Font Name="SansSerif" Size="13" Style="0"/>
+                  <LabelText><![CDATA[Закрыть северный въезд № 1 на 15 с]]></LabelText>
+                </ExtendedProperties>
+              </Control>
+              <Text>
+                <Id>1798170100071</Id>
+                <Name><![CDATA[exportHint]]></Name>
+                <X>728</X>
+                <Y>654</Y>
+                <Label>
+                  <X>12</X>
+                  <Y>0</Y>
+                </Label>
+                <PublicFlag>true</PublicFlag>
+                <PresentationFlag>true</PresentationFlag>
+                <ShowLabel>false</ShowLabel>
+                <DrawMode>SHAPE_DRAW_2D</DrawMode>
+                <EmbeddedIcon>false</EmbeddedIcon>
+                <Z>0</Z>
+                <Rotation>0.0</Rotation>
+                <Color>-11243392</Color>
+                <Text><![CDATA[В конце прогона CSV сохраняется в results.]]></Text>
+                <Font>
+                  <Name><![CDATA[SansSerif]]></Name>
+                  <Size>13</Size>
+                  <Style>0</Style>
+                </Font>
+                <Alignment>LEFT</Alignment>
+              </Text>
+              <Group>
+                <Id>1798170100072</Id>
+                <Name><![CDATA[roadLayer]]></Name>
+                <X>0</X>
+                <Y>78</Y>
+                <Label>
+                  <X>12</X>
+                  <Y>0</Y>
+                </Label>
+                <PublicFlag>true</PublicFlag>
+                <PresentationFlag>true</PresentationFlag>
+                <ShowLabel>false</ShowLabel>
+                <DrawMode>SHAPE_DRAW_2D</DrawMode>
+                <EmbeddedIcon>false</EmbeddedIcon>
+                <Z>0</Z>
+                <Rotation>0.0</Rotation>
+                <Presentation/>
+              </Group>
+            </Presentation>
+          </Level>
+        </Presentation>
+      </ActiveObjectClass>
+    </ActiveObjectClasses>
+    <DifferentialEquationsMethod>EULER</DifferentialEquationsMethod>
+    <MixedEquationsMethod>RK45_NEWTON</MixedEquationsMethod>
+    <AlgebraicEquationsMethod>MODIFIED_NEWTON</AlgebraicEquationsMethod>
+    <AbsoluteAccuracy>1.0E-5</AbsoluteAccuracy>
+    <FixedTimeStep>0.001</FixedTimeStep>
+    <RelativeAccuracy>1.0E-5</RelativeAccuracy>
+    <TimeAccuracy>1.0E-5</TimeAccuracy>
+    <Frame>
+      <Id>1282292499997</Id>
+      <Width>1080</Width>
+      <Height>690</Height>
+    </Frame>
+    <Database>
+      <Id>1282292499995</Id>
+      <Logging>false</Logging>
+      <AutoExport>false</AutoExport>
+      <ShutdownCompact>false</ShutdownCompact>
+      <ImportSettings/>
+      <ExportSettings/>
+    </Database>
+    <RunConfiguration ActiveObjectClassId="1798170100001">
+      <Id>1488382392769</Id>
+      <Name><![CDATA[RunConfiguration]]></Name>
+      <MaximumMemory>512</MaximumMemory>
+      <ModelTimeProperties>
+        <StopOption><![CDATA[Never]]></StopOption>
+        <InitialDate><![CDATA[1798156800000]]></InitialDate>
+        <InitialTime><![CDATA[0.0]]></InitialTime>
+        <FinalDate><![CDATA[1798157040000]]></FinalDate>
+        <FinalTime><![CDATA[100.0]]></FinalTime>
+      </ModelTimeProperties>
+      <AnimationProperties>
+        <StopNever>true</StopNever>
+        <ExecutionMode><![CDATA[realTimeScaled]]></ExecutionMode>
+        <RealTimeScale>4.0</RealTimeScale>
+        <EnableZoomAndPanning>true</EnableZoomAndPanning>
+        <EnableDeveloperPanel>false</EnableDeveloperPanel>
+        <ShowDeveloperPanelOnStart>false</ShowDeveloperPanelOnStart>
+      </AnimationProperties>
+      <Inputs/>
+      <Outputs/>
+    </RunConfiguration>
+    <Experiments>
+      <SimulationExperiment ActiveObjectClassId="1798170100001">
+        <Id>1798170100073</Id>
+        <Name><![CDATA[Simulation]]></Name>
+        <CommandLineArguments/>
+        <MaximumMemory>512</MaximumMemory>
+        <RandomNumberGenerationType>fixedSeed</RandomNumberGenerationType>
+        <CustomGeneratorCode>new Random()</CustomGeneratorCode>
+        <SeedValue>101</SeedValue>
+        <SelectionModeForSimultaneousEvents>LIFO</SelectionModeForSimultaneousEvents>
+        <VmArgs/>
+        <LoadRootFromSnapshot>false</LoadRootFromSnapshot>
+        <Presentation/>
+        <Parameters>
+          <Parameter>
+            <ParameterName><![CDATA[gridRows]]></ParameterName>
+          </Parameter>
+          <Parameter>
+            <ParameterName><![CDATA[gridCols]]></ParameterName>
+          </Parameter>
+          <Parameter>
+            <ParameterName><![CDATA[horizon]]></ParameterName>
+          </Parameter>
+          <Parameter>
+            <ParameterName><![CDATA[scenarioSeed]]></ParameterName>
+          </Parameter>
+          <Parameter>
+            <ParameterName><![CDATA[arrivalRate]]></ParameterName>
+          </Parameter>
+          <Parameter>
+            <ParameterName><![CDATA[demandPattern]]></ParameterName>
+          </Parameter>
+          <Parameter>
+            <ParameterName><![CDATA[laneCapacity]]></ParameterName>
+          </Parameter>
+          <Parameter>
+            <ParameterName><![CDATA[transitSeconds]]></ParameterName>
+          </Parameter>
+          <Parameter>
+            <ParameterName><![CDATA[minGreen]]></ParameterName>
+          </Parameter>
+          <Parameter>
+            <ParameterName><![CDATA[yellowSeconds]]></ParameterName>
+          </Parameter>
+          <Parameter>
+            <ParameterName><![CDATA[fixedGreen]]></ParameterName>
+          </Parameter>
+          <Parameter>
+            <ParameterName><![CDATA[incidentRate]]></ParameterName>
+          </Parameter>
+          <Parameter>
+            <ParameterName><![CDATA[roadLinks]]></ParameterName>
+          </Parameter>
+          <Parameter>
+            <ParameterName><![CDATA[routes]]></ParameterName>
+          </Parameter>
+          <Parameter>
+            <ParameterName><![CDATA[localPolicies]]></ParameterName>
+          </Parameter>
+          <Parameter>
+            <ParameterName><![CDATA[exchangeNeighbors]]></ParameterName>
+          </Parameter>
+          <Parameter>
+            <ParameterName><![CDATA[controller]]></ParameterName>
+          </Parameter>
+        </Parameters>
+        <PresentationProperties>
+          <EnableZoomAndPanning>true</EnableZoomAndPanning>
+          <ExecutionMode><![CDATA[realTimeScaled]]></ExecutionMode>
+          <Title><![CDATA[NeuroSim]]></Title>
+          <EnableDeveloperPanel>true</EnableDeveloperPanel>
+          <ShowDeveloperPanelOnStart>false</ShowDeveloperPanelOnStart>
+          <RealTimeScale>4.0</RealTimeScale>
+        </PresentationProperties>
+        <ModelTimeProperties>
+          <StopOption><![CDATA[Never]]></StopOption>
+          <InitialDate><![CDATA[1798156800000]]></InitialDate>
+          <InitialTime><![CDATA[0.0]]></InitialTime>
+          <FinalDate><![CDATA[1798157040000]]></FinalDate>
+          <FinalTime><![CDATA[100.0]]></FinalTime>
+        </ModelTimeProperties>
+        <BypassInitialScreen>true</BypassInitialScreen>
+      </SimulationExperiment>
+    </Experiments>
+    <JavaClasses>
+      <JavaClass>
+        <Id>1798170100074</Id>
+        <Name><![CDATA[DemandRandom]]></Name>
+        <Text><![CDATA[/** MT19937 with integer seed and sampling rules matching random.Random for
+ * nonnegative 31-bit scenario seeds. Only demand and incidents use this stream.
+ */
+public final class DemandRandom {
+    private final int[] state = new int[624];
+    private int cursor = 624;
+
+    public DemandRandom(int seed) {
+        if (seed < 0) throw new IllegalArgumentException("Negative seed");
+        state[0] = 19650218;
+        for (int i = 1; i < 624; i++)
+            state[i] = 1812433253 * mix(state[i - 1]) + i;
+        int i = 1;
+        for (int k = 0; k < 624; k++) {
+            state[i] = (state[i] ^ mix(state[i - 1]) * 1664525) + seed;
+            if (++i == 624) { state[0] = state[623]; i = 1; }
+        }
+        for (int k = 0; k < 623; k++) {
+            state[i] = (state[i] ^ mix(state[i - 1]) * 1566083941) - i;
+            if (++i == 624) { state[0] = state[623]; i = 1; }
+        }
+        state[0] = 0x80000000;
+    }
+
+    private static int mix(int x) { return x ^ (x >>> 30); }
+
+    private int next() {
+        if (cursor == 624) {
+            for (int i = 0; i < 624; i++) {
+                int bits = (state[i] & 0x80000000) | (state[(i+1)%624] & 0x7fffffff);
+                state[i] = state[(i+397)%624] ^ (bits >>> 1) ^ ((bits & 1) * 0x9908b0df);
+            }
+            cursor = 0;
+        }
+        int x = state[cursor++];
+        x ^= x >>> 11;
+        x ^= (x << 7) & 0x9d2c5680;
+        x ^= (x << 15) & 0xefc60000;
+        return x ^ (x >>> 18);
+    }
+
+    public double uniform() {
+        return ((next() >>> 5) * 67108864.0 + (next() >>> 6)) / 9007199254740992.0;
+    }
+
+    public int choose(int bound) {
+        int shift = Integer.numberOfLeadingZeros(bound);
+        int value;
+        do { value = next() >>> shift; } while (value >= bound);
+        return value;
+    }
+}]]></Text>
+      </JavaClass>
+      <JavaClass>
+        <Id>1798170100075</Id>
+        <Name><![CDATA[TrafficNetwork]]></Name>
+        <Text><![CDATA[import java.util.ArrayDeque;
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.List;
+
+/** One call to step represents one second. Sides are N, E, S, W.
+ * Each node handles at most one vehicle per second, including both green approaches.
+ */
+public final class TrafficNetwork {
+    public static final int[] DX = {0, 1, 0, -1}, DY = {-1, 0, 1, 0};
+
+    public static final class Vehicle {
+        public final int id, born;
+        public final int[] route;
+        public int index, ready, wait;
+        Vehicle(int id, int born, int[] route) {
+            this.id = id;
+            this.born = born;
+            this.route = route;
+        }
+    }
+
+    public static final class Approach {
+        public final ArrayDeque<Vehicle> pending = new ArrayDeque<>();
+        public final ArrayDeque<Vehicle> lane = new ArrayDeque<>();
+        public int blockedUntil;
+
+        int ready() { return lane.isEmpty() ? Integer.MAX_VALUE : lane.peek().ready; }
+        public int queue(int time) {
+            int count = pending.size();
+            for (Vehicle car : lane) {
+                if (car.ready > time) break;
+                count++;
+            }
+            return count;
+        }
+    }
+
+    public static final class Junction {
+        public final Approach[] sides = {new Approach(), new Approach(), new Approach(), new Approach()};
+        public final int[] neighbor = new int[4];
+        public final List<int[]> paths = new ArrayList<>();
+        public int phase, age, clearance, request, incoming;
+        public double recent;
+        public String policy;
+        double occupancy(int capacity) {
+            int count = 0;
+            for (Approach side : sides) count += side.lane.size();
+            return count / (4.0 * capacity);
+        }
+    }
+
+    public final int rows, cols, horizon, capacity, transit, minGreen, amber, fixedGreen, seed;
+    public final double rate, incidentRate;
+    public final String pattern;
+    public final boolean exchange;
+    public final Junction[] nodes;
+    private final DemandRandom rng;
+    private final int[][] distance;
+    private final boolean customRoutes;
+
+    public int t, generated, completed, changes, queued;
+    public long waitingTime, travelTime;
+    public double reward;
+
+    public TrafficNetwork(int rows, int cols, int horizon, int seed, double rate, String pattern,
+            int capacity, int transit, int minGreen, int amber, int fixedGreen, double incidentRate,
+            int[][] links, int[][] routes, String[] policies, boolean exchange) {
+        if (rows < 1 || rows > 4 || cols < 1 || cols > 4 || horizon < 1 || horizon > 3600 ||
+                capacity < 1 || capacity > 100 || transit < 1 || transit > 60 ||
+                minGreen < 1 || minGreen > 120 || amber < 1 || amber > 30 ||
+                fixedGreen < 1 || fixedGreen > 120 || !(rate >= 0 && rate <= 1) ||
+                !(incidentRate >= 0 && incidentRate <= 1) ||
+                !Arrays.asList("peak","off-peak","uniform").contains(pattern))
+            throw new IllegalArgumentException("Invalid scenario parameters");
+        this.rows = rows;
+        this.cols = cols;
+        this.horizon = horizon;
+        this.seed = seed;
+        this.rate = rate;
+        this.pattern = pattern;
+        this.capacity = capacity;
+        this.transit = transit;
+        this.minGreen = minGreen;
+        this.amber = amber;
+        this.fixedGreen = fixedGreen;
+        this.incidentRate = incidentRate;
+        this.exchange = exchange;
+        rng = new DemandRandom(seed);
+        nodes = new Junction[rows * cols];
+        if (policies.length != 0 && policies.length != nodes.length)
+            throw new IllegalArgumentException("Supply one policy per junction");
+        for (int i = 0; i < nodes.length; i++) {
+            Junction j = nodes[i] = new Junction();
+            j.policy = policies.length == 0 ? "adaptive" : policies[i];
+            if (!Arrays.asList("fixed","adaptive","oldest").contains(j.policy))
+                throw new IllegalArgumentException("Unknown local policy: " + j.policy);
+            for (int d = 0; d < 4; d++) j.neighbor[d] = links.length == 0 ? grid(i,d) : -1;
+        }
+        for (int[] link : links) {
+            if (link.length != 2) throw new IllegalArgumentException("Expected two endpoints");
+            int d = direction(link[0],link[1]);
+            nodes[link[0]].neighbor[d] = link[1];
+            nodes[link[1]].neighbor[d ^ 2] = link[0];
+        }
+        distance = new int[nodes.length][];
+        if (links.length != 0)
+            for (int i = 0; i < nodes.length; i++) distance[i] = distances(i);
+        customRoutes = routes.length != 0;
+        for (int[] route : routes) {
+            if (route.length == 0 || route[0] < 0 || route[0] >= nodes.length || !boundary(route[0]))
+                throw new IllegalArgumentException("Routes must start on the boundary");
+            for (int k = 1; k < route.length; k++) {
+                int a = route[k-1], b = route[k];
+                if (nodes[a].neighbor[direction(a,b)] != b)
+                    throw new IllegalArgumentException("Route crosses a missing road");
+            }
+            nodes[route[0]].paths.add(route.clone());
+        }
+    }
+
+    public int grid(int i, int d) {
+        int x = i % cols + DX[d], y = i / cols + DY[d];
+        return x < 0 || x >= cols || y < 0 || y >= rows ? -1 : y * cols + x;
+    }
+
+    private boolean boundary(int i) {
+        for (int d = 0; d < 4; d++) if (grid(i,d) < 0) return true;
+        return false;
+    }
+
+    private int direction(int from, int to) {
+        if (from >= 0 && from < nodes.length && to >= 0)
+            for (int d = 0; d < 4; d++) if (grid(from,d) == to) return d;
+        throw new IllegalArgumentException("Non-adjacent endpoints: " + from + ", " + to);
+    }
+
+    private int[] distances(int target) {
+        int[] result = new int[nodes.length];
+        Arrays.fill(result,-1);
+        result[target] = 0;
+        ArrayDeque<Integer> frontier = new ArrayDeque<>();
+        frontier.add(target);
+        while (!frontier.isEmpty()) {
+            int a = frontier.remove();
+            for (int b : nodes[a].neighbor) if (b >= 0 && result[b] < 0) {
+                result[b] = result[a] + 1;
+                frontier.add(b);
+            }
+        }
+        for (int value : result) if (value < 0) throw new IllegalArgumentException("Disconnected grid");
+        return result;
+    }
+
+    private int[] route(int start) {
+        if (customRoutes) {
+            List<int[]> paths = nodes[start].paths;
+            return paths.isEmpty() ? null : paths.get(rng.choose(paths.size()));
+        }
+        int target = rng.choose(nodes.length), a = start, length = 1;
+        int[] path = new int[nodes.length], options = new int[4];
+        path[0] = a;
+        while (a != target) {
+            int count = 0;
+            if (distance[target] != null) {
+                for (int b : nodes[a].neighbor)
+                    if (b >= 0 && distance[target][b] < distance[target][a]) options[count++] = b;
+            } else {
+                if (a % cols != target % cols) options[count++] = a + Integer.compare(target % cols,a % cols);
+                if (a / cols != target / cols) options[count++] = a + cols * Integer.compare(target / cols,a / cols);
+            }
+            a = options[rng.choose(count)];
+            path[length++] = a;
+        }
+        return Arrays.copyOf(path,length);
+    }
+
+    public void incident(int i, int d, int seconds) {
+        if (i < 0 || i >= nodes.length || d < 0 || d > 3 || seconds < 1 || seconds > 600)
+            throw new IllegalArgumentException("Invalid incident");
+        Approach side = nodes[i].sides[d];
+        side.blockedUntil = Math.max(side.blockedUntil,t + seconds);
+    }
+
+    private void demand() {
+        double peak = Math.sin(Math.PI * t / horizon);
+        double factor = pattern.equals("peak") ? 0.65 + 0.7 * (peak * peak) :
+                        pattern.equals("off-peak") ? 0.55 : 1.0;
+        if (rng.uniform() < incidentRate) incident(rng.choose(nodes.length),rng.choose(4),6 + rng.choose(13));
+        for (int i = 0; i < nodes.length; i++) {
+            nodes[i].incoming = 0;
+            for (int d = 0; d < 4; d++) {
+                if (grid(i,d) >= 0) continue;
+                Approach side = nodes[i].sides[d];
+                if (rng.uniform() < rate * factor * (d % 2 == 0 ? 0.85 : 1.15)) {
+                    int[] path = route(i);
+                    if (path != null) side.pending.add(new Vehicle(++generated,t,path));
+                }
+                while (!side.pending.isEmpty() && side.lane.size() < capacity) {
+                    Vehicle car = side.pending.remove();
+                    car.ready = t + transit;
+                    side.lane.add(car);
+                    nodes[i].incoming++;
+                }
+            }
+        }
+    }
+
+    /** Compute all requests from the same pre-arrival sensor readings. */
+    public int[] decide(String controller) {
+        boolean multi = "multi".equals(controller);
+        if (!multi && !"fixed".equals(controller) && !"adaptive".equals(controller))
+            throw new IllegalArgumentException("Unknown controller: " + controller);
+        int[] actions = new int[nodes.length];
+        for (int i = 0; i < nodes.length; i++) {
+            Junction j = nodes[i];
+            String rule = multi ? j.policy : controller;
+            if (rule.equals("fixed")) {
+                actions[i] = j.phase ^ (j.age >= fixedGreen ? 1 : 0);
+                continue;
+            }
+            double[] weights = new double[4];
+            for (int d = 0; d < 4; d++) {
+                Approach side = j.sides[d];
+                weights[d] = rule.equals("oldest") ? Math.max(0,t - side.ready()) : side.queue(t);
+                int opposite = j.neighbor[d ^ 2];
+                if (multi && exchange && opposite >= 0)
+                    weights[d] *= 1 - nodes[opposite].occupancy(capacity);
+            }
+            double diff = weights[1] + weights[3] - weights[0] - weights[2];
+            actions[i] = diff == 0 ? j.phase : diff > 0 ? 1 : 0;
+        }
+        return actions;
+    }
+
+    private boolean release(int i, Approach side) {
+        if (side.ready() > t || side.blockedUntil > t) return false;
+        Vehicle car = side.lane.peek();
+        if (car.index + 1 == car.route.length) {
+            completed++;
+            travelTime += t + 1 - car.born;
+        } else {
+            int dest = car.route[car.index+1];
+            Approach out = nodes[dest].sides[direction(dest,i)];
+            if (out.lane.size() >= capacity) return false;
+            car.index++;
+            car.ready = t + transit;
+            out.lane.add(car);
+            nodes[dest].incoming++;
+        }
+        side.lane.remove();
+        return true;
+    }
+
+    private void serve(int i, int action) {
+        Junction j = nodes[i];
+        j.request = action;
+        if (j.clearance == 0 && action != j.phase && j.age >= minGreen) {
+            j.clearance = amber;
+            changes++;
+        }
+        if (j.clearance > 0) {
+            if (--j.clearance == 0) {
+                j.phase ^= 1;
+                j.age = 0;
+            }
+            return;
+        }
+        j.age++;
+        int first = j.phase;
+        if (j.sides[first+2].ready() < j.sides[first].ready()) first += 2;
+        if (!release(i,j.sides[first])) release(i,j.sides[first ^ 2]);
+    }
+
+    public double step(int[] actions) {
+        if (t >= horizon || actions.length != nodes.length) throw new IllegalArgumentException("Invalid step");
+        for (int a : actions) if (a != 0 && a != 1) throw new IllegalArgumentException("Invalid phase");
+        int before = completed, switches = changes;
+        demand();
+        for (int i = 0; i < nodes.length; i++) serve(i,actions[i]);
+        queued = 0;
+        for (Junction j : nodes) {
+            for (Approach side : j.sides) {
+                queued += side.pending.size();
+                for (Vehicle car : side.lane) if (car.ready <= t) {
+                    car.wait++;
+                    queued++;
+                }
+            }
+            j.recent = 0.8 * j.recent + 0.2 * j.incoming;
+        }
+        waitingTime += queued;
+        t++;
+        reward = completed - before - 0.15 * queued / nodes.length
+                 - 0.25 * queued / Math.max(1,generated) - 0.2 * (changes - switches);
+        return reward;
+    }
+
+    public double[] metrics() {
+        return new double[] { (double)waitingTime / Math.max(1,generated),
+            (double)waitingTime / Math.max(1,t), 3600.0 * completed / Math.max(1,t),
+            (double)travelTime / Math.max(1,completed), 100.0 * completed / Math.max(1,generated), changes };
+    }
+}]]></Text>
+      </JavaClass>
+      <JavaClass>
+        <Id>1798170100076</Id>
+        <Name><![CDATA[TrafficView]]></Name>
+        <Text><![CDATA[import com.anylogic.engine.presentation.*;
+import java.awt.Color;
+import java.awt.Font;
+import java.util.ArrayList;
+import java.util.List;
+
+/** Native AnyLogic presentation. Coordinates here are pixels relative to the map group. */
+public final class TrafficView {
+    private static final Color ROAD = new Color(0x35475a), DASH = new Color(0x8798a6);
+    private static final Color GO = new Color(0x40eeab), STOP = new Color(0xff6b63);
+    private static final Color AMBER = new Color(0xffbe42), BLOCK = new Color(0xf64687);
+    private static final Color CAR = new Color(0xf5fbff), WAIT = new Color(0x7cd7ff);
+    private static final Color LABEL = new Color(0x173648);
+    private final TrafficNetwork net;
+    private final ShapeGroup layer;
+    private final double dx, dy;
+    private final List<Arm> arms = new ArrayList<>();
+    private final ShapeRectangle[] bars = new ShapeRectangle[60];
+    private final int[] history = new int[bars.length];
+    private int lastSample;
+
+    private ShapeRectangle box(double x, double y, double width, double height, Color fill) {
+        ShapeRectangle rect = new ShapeRectangle();
+        rect.setPos(x,y);
+        rect.setSize(width,height);
+        rect.setLineColor((Color)null);
+        rect.setFillColor(fill);
+        rect.setVisible(true);
+        layer.add(rect);
+        return rect;
+    }
+
+    private ShapeText label(double x, double y, String text, Color ink, int size) {
+        ShapeText shape = new ShapeText(true,x,y,0,ink,text,
+                new Font("SansSerif",Font.BOLD,size),TextAlignment.ALIGNMENT_CENTER);
+        layer.add(shape);
+        return shape;
+    }
+
+    public TrafficView(TrafficNetwork net, ShapeGroup layer) {
+        this.net = net;
+        this.layer = layer;
+        dx = 680.0 / (net.cols + 0.45);
+        dy = 496.0 / (net.rows + 0.45);
+        // Inscribed blocks leave a sidewalk between buildings and roads.
+        for (int r = 0; r <= net.rows; r++) for (int c = 0; c <= net.cols; c++) {
+            double left = Math.max(18, centerX(c-1)+36), right = Math.min(678,centerX(c)-36);
+            double top = Math.max(14,centerY(r-1)+36), bottom = Math.min(506,centerY(r)-36);
+            double w = right-left, h = bottom-top;
+            if (w < 15 || h < 15) continue;
+            boolean park = (r + c * 2) % 4 == 1;
+            box(left,top,w,h,new Color(park ? 0xc1e4d3 : 0xd1dfe3));
+            for (double u = 8; u + 22 < w; u += 37)
+                for (double v = 8; v + 18 < h; v += 34) {
+                    if (park) {
+                        box(left+u,top+v,10,10,new Color(0x92cbb1));
+                    } else {
+                        box(left+u+2,top+v+3,21,16,new Color(0xb9ccd3));
+                        box(left+u,top+v,21,16,new Color(0xeef4f5));
+                    }
+                }
+        }
+        for (int i = 0; i < net.nodes.length; i++) {
+            double x = centerX(i % net.cols), y = centerY(i / net.cols);
+            box(x-20,y-20,40,40,ROAD);
+            label(x,y-9,Integer.toString(i+1),CAR,13);
+            for (int d = 0; d < 4; d++) {
+                if (net.grid(i,d) >= 0 && net.nodes[i].neighbor[d] < 0) continue;
+                arms.add(new Arm(i,d,x,y));
+            }
+        }
+        for (int k = 0; k < bars.length; k++)
+            bars[k] = box(728 + 5.35*k, 472, 4, 1, new Color(0x137c80));
+        refresh();
+    }
+
+    private double centerX(int c) { return 348 + (c - (net.cols-1)/2.0)*dx; }
+    private double centerY(int r) { return 260 + (r - (net.rows-1)/2.0)*dy; }
+
+    private final class Arm {
+        final int i, d, ux, uy;
+        final double x, y, length;
+        final ShapeRectangle signal;
+        final ShapeText queue;
+        final List<ShapeRectangle> cars = new ArrayList<>();
+
+        Arm(int i, int d, double x, double y) {
+            this.i=i;
+            this.d=d;
+            this.x=x;
+            this.y=y;
+            ux = TrafficNetwork.DX[d];
+            uy = TrafficNetwork.DY[d];
+            boolean boundary = net.grid(i,d) < 0;
+            length = (ux == 0 ? dy : dx) * (boundary ? 0.725 : 1);
+            double end = boundary ? length : length / 2;
+            // Each arm draws half a road, with space reserved for the opposite lane.
+            strip(20,0,end-20+0.5,40,ROAD);
+            for (double s=27; s+6<end; s+=14) strip(s,0,6,1,DASH);
+            signal = strip(20,10,4,16,GO);
+            queue = label(x + ux*32 + uy*29, y + uy*32 - ux*29 - 8,"",LABEL,12);
+        }
+
+        ShapeRectangle strip(double start, double lateral, double span, double width, Color color) {
+            double w = ux == 0 ? width : span, h = ux == 0 ? span : width;
+            return box(x+ux*(start+span/2)+uy*lateral-w/2,
+                       y+uy*(start+span/2)-ux*lateral-h/2,w,h,color);
+        }
+
+        void refresh() {
+            TrafficNetwork.Junction junction = net.nodes[i];
+            TrafficNetwork.Approach a = junction.sides[d];
+            boolean blocked = a.blockedUntil > net.t;
+            signal.setFillColor(blocked ? BLOCK : junction.clearance > 0 ? AMBER :
+                                junction.phase == d % 2 ? GO : STOP);
+            int count = a.queue(net.t);
+            queue.setText(blocked ? "×" : count == 0 ? "" : Integer.toString(count));
+            queue.setColor(blocked ? BLOCK : LABEL);
+            double span = length - 32 - (net.grid(i,d) < 0 ? 0 : 22);
+            double size = Math.min(12,Math.max(2,span/(net.capacity+1)*0.86));
+            int k = 0;
+            for (TrafficNetwork.Vehicle car : a.lane) {
+                if (k == cars.size()) cars.add(strip(0,10,size,8,CAR));
+                ShapeRectangle shape = cars.get(k);
+                double gap = Math.max((car.ready-net.t)/(double)net.transit,k/(net.capacity+1.0));
+                double dist = 28 + size/2 + span * Math.min(1,gap);
+                shape.setPos(x+ux*dist+uy*10-shape.getWidth()/2,
+                             y+uy*dist-ux*10-shape.getHeight()/2);
+                shape.setFillColor(car.ready <= net.t ? WAIT : CAR);
+                shape.setVisible(true);
+                k++;
+            }
+            while (k < cars.size()) cars.get(k++).setVisible(false);
+        }
+    }
+
+    public void refresh() {
+        for (Arm arm : arms) arm.refresh();
+        if (lastSample != net.t) {
+            System.arraycopy(history,1,history,0,history.length-1);
+            history[history.length-1] = net.queued;
+            lastSample = net.t;
+        }
+        int max = 1;
+        for (int n : history) max = Math.max(n,max);
+        for (int i = 0; i < bars.length; i++) {
+            double height = Math.max(1,history[i]*63.0/max);
+            bars[i].setHeight(height);
+            bars[i].setY(473-height);
+        }
+    }
+}]]></Text>
+      </JavaClass>
+    </JavaClasses>
+    <ModelResources/>
+  </Model>
+</AnyLogicWorkspace>

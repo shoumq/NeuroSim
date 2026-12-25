@@ -1,8 +1,10 @@
 # NeuroSim
 
-NeuroSim is a local research platform for traffic-signal control. A Vue dashboard displays a live city, a Go API coordinates experiments, and a Python worker runs the traffic model and trains PyTorch policies through Stable-Baselines3.
+NeuroSim models traffic-signal control. Open [NeuroSim.alp](anylogic/NeuroSim.alp) in AnyLogic 8.9.11 PLE and run **Simulation** to simulate the city locally. The project contains the complete traffic model, presentation and CSV output. See the [AnyLogic guide](anylogic/README.md) for parameters and verification.
 
-## Launch
+The web research platform runs separately. Its Vue dashboard displays a live city, the Go API coordinates experiments, and the Python worker runs the reference model and trains PyTorch policies through Stable-Baselines3.
+
+## Launch the web platform
 
 From the repository root, run the following command with Docker Compose.
 
@@ -26,6 +28,7 @@ Run `docker compose stop` to stop the platform. PostgreSQL records and model fil
 
 | Component | Responsibilities |
 |---|---|
+| `anylogic/NeuroSim.alp` | AnyLogic experiment, one-second event, vehicles, routing, signals, incidents, local controllers, animation and metrics. |
 | `api/` | Go REST API, worker dispatch, PostgreSQL run records, progress reconciliation, WebSocket delivery, CSV export, static frontend hosting. |
 | `worker/engine.py` | Seeded demand and incident generation, event timestamps, synchronous one-second transitions, lane capacity, signals and metrics. |
 | `worker/environment.py`, `multi.py` | Gymnasium observations and actions, fixed/adaptive baselines and decentralized policies. |
